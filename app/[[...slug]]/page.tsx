@@ -4,6 +4,8 @@ import { headers } from 'next/headers';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { garHostFor, homepageContentDir, type GarHost } from '@/lib/host';
+import { getSlots, substituteSlots } from '@/lib/cmsCopy';
+import { PAGE_SLOT_DEFAULTS, pageKeyForPath } from '@/lib/page-slots';
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
@@ -92,20 +94,28 @@ export default async function CatchAll({ params }: { params: Promise<Params> }) 
   if (!resolved) notFound();
   const content = await loadContent(resolved.path);
   if (!content) notFound();
+
+  // Phase 3.5: fetch CMS slot overrides and substitute `{{slotName}}`
+  // placeholders in the HTML. Defaults in lib/page-slots.ts; CREOS
+  // overrides via /api/public/page-content/gar-hub.<path>. Edits in
+  // /cms/page-content propagate within ~60s.
+  const pageKey = pageKeyForPath(resolved.path);
+  const slots = await getSlots(pageKey, PAGE_SLOT_DEFAULTS[pageKey] || {});
+  const resolvedBody = substituteSlots(content.body, slots);
+  const resolvedHead = substituteSlots(content.headInline, slots);
+
   return (
     <>
       {/* Inline the page's <head> content (styles, meta, links, scripts)
-          into the body — Next's layout owns the real <head>. Rendered
-          <style> and <link rel="stylesheet"> tags still apply even when
-          they land in the body; <script src=…> tags still execute. */}
+          into the body — Next's layout owns the real <head>. */}
       <div
         // eslint-disable-next-line react/no-danger
-        dangerouslySetInnerHTML={{ __html: content.headInline }}
+        dangerouslySetInnerHTML={{ __html: resolvedHead }}
         suppressHydrationWarning
       />
       <div
         // eslint-disable-next-line react/no-danger
-        dangerouslySetInnerHTML={{ __html: content.body }}
+        dangerouslySetInnerHTML={{ __html: resolvedBody }}
         suppressHydrationWarning
       />
     </>

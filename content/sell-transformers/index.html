@@ -69,7 +69,7 @@
 <section class="hero hero--photo">
   <div class="hero-content">
     <div class="hero-breadcrumb"><a href="/">Home</a> &rsaquo; Sell Transformers</div>
-    <h1 class="hero-title">WE BUY<br><span class="highlight">TRANSFORMERS</span></h1>
+    <h1 class="hero-title">{{hero_headline}}</h1>
     <p class="hero-subtitle">Oil-filled and dry type, 500 kVA to 100 MVA. Send us the nameplate and
       you'll have a written purchase offer within two business days. We handle rigging, removal and freight.</p>
     <div class="hero-cta">
@@ -83,7 +83,7 @@
   <div class="container">
     <div class="section-header">
       <div class="section-label">What We Buy</div>
-      <h2 class="section-title">If it moved power, we'll look at it</h2>
+      <h2 class="section-title">{{section_1_title}}</h2>
     </div>
     <div class="features-grid">
       <div class="feature-card"><div class="feature-icon"></div><h3>Substation &amp; power transformers</h3>
@@ -106,7 +106,7 @@
   <div class="container">
     <div class="section-header">
       <div class="section-label">Straight Answer</div>
-      <h2 class="section-title">What actually raises your number</h2>
+      <h2 class="section-title">{{section_2_title}}</h2>
     </div>
     <div class="features-grid">
       <div class="feature-card"><h3>Oil lab report</h3>
@@ -129,7 +129,7 @@
   <div class="container">
     <div class="section-header">
       <div class="section-label">Every Condition</div>
-      <h2 class="section-title">Whatever shape it&rsquo;s in</h2>
+      <h2 class="section-title">{{section_3_title}}</h2>
     </div>
     <div class="features-grid">
       <div class="feature-card"><h3><a href="/scrap-transformers/" style="color:var(--gar-orange);text-decoration:none;">Scrap transformers</a></h3><p>Past saving? We buy it whole and recover the copper, aluminum and steel ourselves.</p></div>
@@ -144,7 +144,7 @@
   <div class="container" style="max-width:760px;">
     <div class="section-header">
       <div class="section-label">Two Business Days</div>
-      <h2 class="section-title">Tell us what you have</h2>
+      <h2 class="section-title">{{section_4_title}}</h2>
       <p style="color:#bdbdbd;max-width:600px;margin:14px auto 0;">Nothing here is required except your name and
         email. If all you have is a photo of the nameplate, send that &mdash; we'll read it and come back to you.</p>
     </div>
@@ -323,7 +323,7 @@
       { weekday: "long", month: "long", day: "numeric", year: "numeric", timeZone: "America/Chicago" });
     var box = document.getElementById("sell-done");
     box.innerHTML =
-      '<h2 style="font-family:var(--font-display);font-size:34px;color:#fff;margin:0 0 12px;letter-spacing:.03em;">GOT IT — REFERENCE ' + j.reference + '</h2>' +
+      '<h2 style="font-family:var(--font-display);font-size:34px;color:#fff;margin:0 0 12px;letter-spacing:.03em;">{{section_5_title}}</h2>' +
       '<p style="color:#ddd;font-size:17px;margin:0 0 12px;">You will receive a purchase offer by <strong style="color:#fff;">end of business ' + due + '</strong>.' +
       (j.assignedTo ? ' ' + j.assignedTo + ' is pricing it and will be your contact.' : '') + '</p>' +
       '<p style="color:#aaa;margin:0 0 10px;">' + (photos > 0
