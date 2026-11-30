@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Study: Demilitarizing Manufacturing-Defect Ammunition | G.A. Rittenhouse</title>
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="apple-touch-icon" href="/favicon.png">
+    <meta name="description" content="How G.A. Rittenhouse built a proprietary demilitarization process for handling manufacturing-defect loaded ammunition that no other vendor would take — and rebuilt it after competitors copied the approach.">
+    <link rel="canonical" href="https://garittenhouse.com/case-studies/ammunition-defect-recycling/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="G.A. Rittenhouse">
+    <meta property="og:url" content="https://garittenhouse.com/case-studies/ammunition-defect-recycling/">
+    <meta property="og:title" content="Case Study: Demilitarizing Manufacturing-Defect Ammunition">
+    <meta property="og:description" content="How we built a proprietary demilitarization process for manufacturing-defect loaded ammunition, watched it get copied, then rebuilt it. A case study in industrial asset recovery innovation.">
+    <meta property="og:image" content="https://gar-usa.com/shared/logo-orange.png">
+    <meta property="og:image:alt" content="G.A. Rittenhouse — Industrial Services">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Case Study: Demilitarizing Manufacturing-Defect Ammunition">
+    <meta name="twitter:description" content="How we built a proprietary demilitarization process for manufacturing-defect loaded ammunition, watched it get copied, then rebuilt it.">
+    <meta name="twitter:image" content="https://gar-usa.com/shared/logo-orange.png">
+    <meta name="robots" content="index, follow">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"How We Built a Recycling Stream Out of a Manufacturing Defect","description":"A case study on developing a proprietary demilitarization process for manufacturing-defect loaded ammunition that no other vendor would handle.","datePublished":"2026-07-06","dateModified":"2026-07-06","author":{"@type":"Organization","name":"G.A. Rittenhouse","url":"https://gar-usa.com"},"publisher":{"@id":"https://gar-usa.com#organization"},"image":"https://gar-usa.com/shared/logo-orange.png","mainEntityOfPage":"https://garittenhouse.com/case-studies/ammunition-defect-recycling/","articleSection":"Case Studies","keywords":"demilitarization, ammunition, industrial asset recovery, ATF compliance, manufacturing defect"}</script>
+    <link rel="preload" as="font" type="font/woff2" href="/shared/fonts/bebas-neue-400-latin.woff2" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/shared/fonts/barlow-400-latin.woff2" crossorigin>
+    <link rel="stylesheet" href="/shared/fonts/fonts.css?v=2">
+
+    <style>
+        :root {
+            --gar-orange: #E86A17;
+            --gar-orange-light: #F58220;
+            --gar-orange-dark: #C45A12;
+            --gar-black: #0A0A0A;
+            --gar-charcoal: #1A1A1A;
+            --gar-gray: #2D2D2D;
+            --gar-light-gray: #E5E5E5;
+            --gar-white: #FFFFFF;
+            --font-display: 'Bebas Neue', sans-serif;
+            --font-body: 'Barlow', sans-serif;
+            --font-condensed: 'Barlow Condensed', sans-serif;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: var(--font-body);
+            background: var(--gar-black);
+            color: var(--gar-white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        .bg-pattern {
+            position: fixed; inset: 0;
+            background-image:
+                linear-gradient(rgba(232,106,23,0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(232,106,23,0.03) 1px, transparent 1px);
+            background-size: 60px 60px;
+            pointer-events: none; z-index: 0;
+        }
+
+        /* Header */
+        .header {
+            position: sticky; top: 0; z-index: 100;
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 1.25rem 3rem;
+            background: rgba(10,10,10,0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(232,106,23,0.15);
+        }
+        .header .logo img { height: 44px; }
+        .header-cta { display: flex; align-items: center; gap: 1.5rem; }
+        .header-phone {
+            color: var(--gar-white); text-decoration: none;
+            font-family: var(--font-condensed); font-weight: 600; letter-spacing: 0.05em;
+        }
+        .header-btn {
+            background: var(--gar-orange); color: var(--gar-white);
+            text-decoration: none; padding: 0.7rem 1.4rem;
+            font-family: var(--font-condensed); font-weight: 700;
+            letter-spacing: 0.08em; text-transform: uppercase;
+            transition: background 0.2s;
+        }
+        .header-btn:hover { background: var(--gar-orange-dark); }
+
+        /* Article hero */
+        .article-hero {
+            position: relative; z-index: 1;
+            padding: 5rem 3rem 3rem;
+            max-width: 900px; margin: 0 auto;
+        }
+        .article-eyebrow {
+            display: inline-block;
+            font-family: var(--font-condensed);
+            font-size: 0.85rem; font-weight: 700;
+            letter-spacing: 0.15em; text-transform: uppercase;
+            color: var(--gar-orange);
+            padding: 0.4rem 0.9rem;
+            border: 1px solid var(--gar-orange);
+            margin-bottom: 1.5rem;
+        }
+        .article-title {
+            font-family: var(--font-display);
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            line-height: 1;
+            letter-spacing: 0.01em;
+            margin-bottom: 1.25rem;
+        }
+        .article-title .highlight { color: var(--gar-orange); }
+        .article-lede {
+            font-size: 1.25rem;
+            color: rgba(255,255,255,0.75);
+            max-width: 720px;
+            margin-bottom: 2rem;
+        }
+        .article-meta {
+            display: flex; gap: 1.5rem;
+            font-family: var(--font-condensed);
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.55);
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        .article-meta strong { color: var(--gar-white); font-weight: 600; }
+
+        /* Article body */
+        .article-body {
+            position: relative; z-index: 1;
+            max-width: 780px; margin: 0 auto;
+            padding: 3rem 3rem 5rem;
+        }
+        .article-body h2 {
+            font-family: var(--font-display);
+            font-size: 2.25rem;
+            letter-spacing: 0.02em;
+            margin-top: 3rem;
+            margin-bottom: 1.25rem;
+            color: var(--gar-white);
+        }
+        .article-body h2:first-child { margin-top: 0; }
+        .article-body h3 {
+            font-family: var(--font-condensed);
+            font-size: 1.35rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--gar-orange);
+            margin-top: 2rem;
+            margin-bottom: 0.75rem;
+        }
+        .article-body p {
+            font-size: 1.05rem;
+            color: rgba(255,255,255,0.82);
+            margin-bottom: 1.25rem;
+        }
+        .article-body p strong { color: var(--gar-white); }
+        .article-body ul {
+            list-style: none; padding: 0;
+            margin: 1rem 0 1.5rem;
+        }
+        .article-body ul li {
+            font-size: 1.05rem;
+            color: rgba(255,255,255,0.82);
+            padding-left: 1.5rem;
+            position: relative;
+            margin-bottom: 0.85rem;
+        }
+        .article-body ul li::before {
+            content: "";
+            position: absolute;
+            left: 0; top: 0.65em;
+            width: 8px; height: 8px;
+            background: var(--gar-orange);
+        }
+        .article-body ul li strong { color: var(--gar-white); }
+        .article-body a {
+            color: var(--gar-orange); text-decoration: none;
+            border-bottom: 1px solid var(--gar-orange);
+        }
+        .article-body a:hover { color: var(--gar-orange-light); border-color: var(--gar-orange-light); }
+
+        /* Mid-article CTA */
+        .cta-card {
+            background: linear-gradient(135deg, var(--gar-charcoal) 0%, var(--gar-gray) 100%);
+            border-left: 4px solid var(--gar-orange);
+            padding: 2.5rem;
+            margin: 3rem 0;
+        }
+        .cta-card h3 {
+            font-family: var(--font-display);
+            font-size: 1.9rem;
+            letter-spacing: 0.02em;
+            text-transform: none;
+            color: var(--gar-white);
+            margin-bottom: 0.75rem;
+        }
+        .cta-card p {
+            font-size: 1rem;
+            color: rgba(255,255,255,0.75);
+            margin-bottom: 1.5rem;
+        }
+        .cta-btn {
+            display: inline-block;
+            background: var(--gar-orange); color: var(--gar-white);
+            text-decoration: none; padding: 0.9rem 2rem;
+            font-family: var(--font-condensed); font-weight: 700;
+            letter-spacing: 0.1em; text-transform: uppercase;
+            transition: background 0.2s;
+            border: none;
+        }
+        .cta-btn:hover { background: var(--gar-orange-dark); }
+
+        /* Post footer nav */
+        .post-nav {
+            max-width: 780px; margin: 0 auto;
+            padding: 3rem 3rem 5rem;
+            display: flex; justify-content: space-between; gap: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        .post-nav a {
+            color: var(--gar-white); text-decoration: none;
+            font-family: var(--font-condensed); font-weight: 600;
+            letter-spacing: 0.05em; text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+        .post-nav a:hover { color: var(--gar-orange); }
+
+        /* Footer */
+        .footer {
+            position: relative; z-index: 1;
+            background: var(--gar-charcoal);
+            padding: 3rem;
+            border-top: 1px solid rgba(232,106,23,0.15);
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 3rem;
+            max-width: 1400px; margin: 0 auto;
+        }
+        .footer-brand h3 {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            margin-bottom: 0.75rem;
+            letter-spacing: 0.03em;
+        }
+        .footer-brand p {
+            color: rgba(255,255,255,0.6);
+            font-size: 0.95rem; max-width: 320px;
+        }
+        .footer-col h4 {
+            font-family: var(--font-condensed);
+            font-size: 0.85rem;
+            text-transform: uppercase; letter-spacing: 0.1em;
+            color: var(--gar-orange);
+            margin-bottom: 1rem;
+        }
+        .footer-col ul { list-style: none; padding: 0; }
+        .footer-col ul li { margin-bottom: 0.6rem; }
+        .footer-col ul li a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none; font-size: 0.95rem;
+        }
+        .footer-col ul li a:hover { color: var(--gar-white); }
+        .footer-bottom {
+            max-width: 1400px; margin: 2.5rem auto 0;
+            padding-top: 1.75rem;
+            border-top: 1px solid rgba(255,255,255,0.08);
+            display: flex; justify-content: space-between;
+            font-size: 0.85rem; color: rgba(255,255,255,0.5);
+        }
+
+        @media (max-width: 768px) {
+            .header { padding: 1rem 1.5rem; }
+            .article-hero, .article-body, .post-nav { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+            .footer-bottom { flex-direction: column; gap: 0.75rem; text-align: center; }
+        }
+    
+        /* Banner + in-body figure. These pages carry their own stylesheet and
+           do not link /shared/styles.css, so the rules have to live here. */
+        .article-banner { position: relative; z-index: 1; height: 330px;
+            background-size: cover; background-position: center; margin-bottom: -1rem; }
+        .article-banner::after { content: ''; position: absolute; inset: 0;
+            background: linear-gradient(180deg, rgba(10,10,10,0.55) 0%, rgba(10,10,10,0.35) 45%, rgba(10,10,10,0.92) 100%); }
+        figure.article-figure { margin: 2.5rem 0; }
+        figure.article-figure .fig-img { height: 300px; background-size: cover;
+            background-position: center; border: 1px solid rgba(255,255,255,0.1); }
+        figure.article-figure figcaption { margin-top: 0.7rem; font-family: var(--font-condensed);
+            font-size: 0.9rem; letter-spacing: 0.05em; text-transform: uppercase; color: rgba(255,255,255,0.55); }
+        @media (max-width: 860px) { .article-banner { height: 210px; }
+            figure.article-figure .fig-img { height: 200px; } }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KMLFR3CJ0Q"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-KMLFR3CJ0Q');</script>
+</head>
+<body>
+    <div class="bg-pattern"></div>
+
+    <header class="header">
+        <div class="logo">
+            <a href="/"><img src="/shared/logo-white.png" alt="G.A. Rittenhouse"></a>
+        </div>
+        <div class="header-cta">
+            <a href="tel:+13466800202" class="header-phone">346.680.0202</a>
+            <a href="/valuation/" class="header-btn">Get Quote</a>
+        </div>
+        <button class="mobile-menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <div class="article-banner" style="background-image:url('/shared/img/gh-shutdown-1600.webp?v=1')"></div>
+<section class="article-hero">
+        <span class="article-eyebrow">Case Study</span>
+        <h1 class="article-title">How We Built a<br><span class="highlight">Recycling Stream</span><br>Out of a Manufacturing Defect</h1>
+        <p class="article-lede">
+            A manufacturer had five-foot cubic boxes of loaded ammunition — manufacturing rejects that no vendor would take. We designed a proprietary demilitarization process to handle them. Then competitors copied it. Then we rebuilt it.
+        </p>
+        <div class="article-meta">
+            <span><strong>Published:</strong> July 6, 2026</span>
+            <span><strong>Reading time:</strong> 7 min</span>
+            <span><strong>Category:</strong> Demilitarization</span>
+        </div>
+    </section>
+
+    <article class="article-body">
+        <h2>The client's problem</h2>
+        <p>An ammunition manufacturer approached us with a problem that had been growing quietly for months: they had accumulated dozens of five-foot cubic boxes full of loaded rounds — manufacturing defects that couldn't be sold, couldn't be shipped through normal channels, and couldn't be scrapped through any of the recycling vendors they had already contacted.</p>
+        <p>The units were live rounds. Every one had passed the primer-and-propellant assembly stage, then failed downstream QC — bad crimps, out-of-spec charges, casings misfeeding at final inspection. Perfectly functional as ammunition, but not sellable and not shippable. In storage, they take up space, they carry ATF reporting requirements, they represent unrecoverable material cost, and they generate ongoing insurance exposure. They also don't stop accumulating — every day of production quietly adds to the pile.</p>
+        <p>The client's scrap contractor recycled their regular brass — clean, plentiful, easy — and had done so for years. But brass scrap and loaded ammunition are a categorically different regulatory and safety proposition. Once you're talking loaded munitions, you're operating under an entirely different framework: ATF recordkeeping, secured transport, controlled-environment processing, chain-of-custody documentation. Scrap yards can't touch it. Ordinary demil contractors either don't have volume-scale infrastructure or won't take small commercial batches. The client had been quoted, ignored, or rejected by multiple vendors before we came into the picture.</p>
+
+        <h2>Why other vendors said no</h2>
+        <p>The reasons split roughly into three:</p>
+        <ul>
+            <li><strong>Regulatory risk.</strong> Loaded rounds carry handling, storage and disposition-documentation obligations that ordinary brass recycling does not. The paperwork burden alone exceeds what most scrap operators want to touch.</li>
+            <li><strong>Physical risk.</strong> Manufacturing-defect ammunition is not necessarily reliable ammunition. Failure modes in QC are unpredictable at scale. Processing thousands of rounds when some percentage may behave unexpectedly in a mechanical stripper or thermal disposition process is not a trivial engineering challenge.</li>
+            <li><strong>Economic risk.</strong> No standard rate card exists for this work. Ordinary demil contractors do fixed-scope defense department contracts on qualified inventory. A commercial manufacturer's five-foot cube of QC rejects doesn't fit that model. Pricing it, contracting it, and delivering it profitably is genuinely hard.</li>
+        </ul>
+        <p>Every vendor the client had approached had said no for one of those three reasons. That's why the client's brass-scrap contract had become a lever — the ammunition was the price of admission. Take the problem, get the ongoing recurring business. Refuse the problem, walk away from the account.</p>
+
+        <h2>Why we said yes</h2>
+        <p>Two things drove our decision.</p>
+        <p>First, the account was worth winning. A steady brass recycling relationship with a domestic ammunition manufacturer is material recurring business. Losing it because we wouldn't handle the harder part would have been shortsighted.</p>
+        <p>Second, and more importantly, we saw a category. If this client had an accumulating problem no one else would handle, so did every other domestic ammunition manufacturer. Solve it once for one client, and there's a defensible service line for every client in that vertical. What looked like a favor was actually a bet on a category.</p>
+        <p>We accepted the assignment.</p>
+
+        <h2>What we built</h2>
+        <p>We designed a process specifically for handling manufacturing-defect loaded ammunition — a controlled disassembly workflow that separated recoverable components (brass casings, lead cores, gilding metal) from destroyable components (propellant, primers) under regulated conditions.</p>
+        <p>The engineering had a few specific requirements:</p>
+        <ul>
+            <li><strong>Batch handling at 5-foot cube scale.</strong> The client wasn't going to hand-count or hand-package thousands of rejects. We accepted the boxes as received.</li>
+            <li><strong>Component separation rather than bulk incineration.</strong> Bulk destruction wastes the metal content, which is exactly what the client was trying to recover value on.</li>
+            <li><strong>Chain-of-custody documentation</strong> from the moment the material left the manufacturer's floor to the moment recoverable metals returned to the commodity market — built to support the manufacturer's own ATF recordkeeping, insurable, and independently auditable.</li>
+        </ul>
+        <p>The first project was slow. The second was faster. By the third, we had a repeatable process — and word travels in a small industry.</p>
+
+        <h2>The process gets copied</h2>
+        <p>Within a couple of years, we started seeing similar approaches offered by other vendors. Some elements had clearly been reverse-engineered from watching how our shipments moved. Others were parallel invention. Either way: the category we had built was no longer ours exclusively.</p>
+        <p>Being copied is a form of validation. It's also a competitive threat if you don't respond to it.</p>
+
+        <h2>The next generation</h2>
+        <p>Rather than defend the original process, we retired it internally and rebuilt.</p>
+        <p>The current-generation process improves on the original along four axes:</p>
+        <h3>Automation</h3>
+        <p>Steps that were previously operator-labor-intensive are now mechanized. Throughput per shift is materially higher. Labor variability — historically the biggest source of processing risk — is largely removed.</p>
+        <h3>Documentation and paperwork retention</h3>
+        <p>The paperwork side has been rebuilt to modern standards: better chain-of-custody granularity, cleaner audit exports, faster turnaround on ATF disposition confirmations, longer retention windows for regulatory review. What used to take days now takes hours, and the audit trail is preserved indefinitely.</p>
+        <h3>Scalability</h3>
+        <p>The updated process handles order-of-magnitude larger volume without a proportional cost increase. If a client has a decade of accumulation to dispose of, we can process it inside a normal quarter.</p>
+        <h3>EPA and ATF compliance improvements</h3>
+        <p>Environmental and regulatory frameworks tightened materially in the intervening years. The new process was designed against the current rules, not retrofitted from an older framework. That matters at audit.</p>
+        <p>Clients working with us today are on this process. Vendors who copied the original approach are, by definition, not.</p>
+
+        <div class="cta-card">
+            <h3>Have inventory nobody else will take?</h3>
+            <p>Send us a rough outline — quantities, storage state, timeline pressure, industry. We'll come back with a scoped proposal within five business days. All inbound discussions are confidential.</p>
+            <a href="/valuation/" class="cta-btn">Request a Valuation →</a>
+        </div>
+
+        <h2>Why this matters for you</h2>
+        <p>If you're a defense-adjacent manufacturer with an accumulating problem — QC rejects, decommissioned inventory, end-of-lifecycle munitions or components — the question isn't whether it can be handled. It can. The question is whether you're working with the vendor who invented the category or a vendor who copied its first iteration.</p>
+        <p>We're the first. We've done this before. And when a competitor eventually catches up to our current process, we'll build the next one.</p>
+    </article>
+
+    <nav class="nav" id="site-nav"><a href="/plant-decommissioning/">Decommissioning</a><a href="/asset-recovery/">Asset Recovery</a><a href="/demilitarization/">Demilitarization</a><a href="/industries/">Industries</a><a href="/recoverable/">Platform</a><a href="/insights/">Insights</a><a href="https://gar-usa.com/contact/">Contact</a></nav>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>G.A. RITTENHOUSE</h3>
+                <p>Houston secondary smelters. We buy retired equipment and scrap, resell what has a second life, and melt the rest into new metal.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul><li><a href="https://gar-usa.com/smelting/">Smelting</a></li><li><a href="https://gar-usa.com/metals/">Metals We Buy</a></li><li><a href="https://gar-usa.com/metals/high-temperature-alloys/">High-Temperature Alloys</a></li><li><a href="https://gar-usa.com/recycling/">Recycling</a></li><li><a href="https://gar-usa.com/heavy-transportation/">Transportation</a></li><li><a href="https://gar-usa.com/sell-transformers/">Sell Us a Transformer</a></li></ul>
+            </div>
+            <div class="footer-col"><h4>Recovery Division</h4><ul><li><a href="https://garittenhouse.com/plant-decommissioning/">Plant Decommissioning</a></li><li><a href="https://garittenhouse.com/asset-recovery/">Asset Recovery</a></li><li><a href="https://garittenhouse.com/demilitarization/">Demilitarization</a></li><li><a href="https://garittenhouse.com/consulting/">Consulting</a></li></ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="/insights/">Insights</a></li>
+                    <li><a href="/valuation/">Request Valuation</a></li>
+                    <li><a href="tel:+13466800202">346.680.0202</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025-2026 G.A. Rittenhouse, LLC. All rights reserved.</p>
+            <div>
+                <a href="/" style="color:inherit;text-decoration:none;">garittenhouse.com</a>
+            </div>
+        </div>
+    </footer>
+    <script src="/shared/menu.js?v=1" defer></script>
+</body>
+</html>

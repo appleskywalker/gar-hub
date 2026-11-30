@@ -1,0 +1,1305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Decommissioning &amp; Industrial Asset Recovery | G.A. Rittenhouse</title>
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="apple-touch-icon" href="/favicon.png">
+    <link rel="canonical" href="https://garittenhouse.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="G.A. Rittenhouse">
+    <meta property="og:url" content="https://garittenhouse.com/">
+    <meta property="og:title" content="Plant Decommissioning &amp; Industrial Asset Recovery | G.A. Rittenhouse">
+    <meta property="og:description" content="Plant decommissioning, industrial asset recovery, demolition and demilitarization. We buy and clear retired industrial equipment across the Gulf Coast and nationwide.">
+    <meta property="og:image" content="https://garittenhouse.com/shared/logo-orange.png">
+    <meta property="og:image:alt" content="G.A. Rittenhouse — Industrial Services">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Plant Decommissioning &amp; Industrial Asset Recovery | G.A. Rittenhouse">
+    <meta name="twitter:description" content="Plant decommissioning, industrial asset recovery, demolition and demilitarization. We buy and clear retired industrial equipment across the Gulf Coast and nationwide.">
+    <meta name="twitter:image" content="https://garittenhouse.com/shared/logo-orange.png">
+    <meta name="robots" content="index, follow">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://garittenhouse.com#organization","name":"G.A. Rittenhouse","alternateName":"GAR","url":"https://garittenhouse.com","logo":"https://garittenhouse.com/shared/logo-orange.png","description":"Industrial asset recovery, demilitarization, demolition, transportation, consulting, and recycling for manufacturing, ammunition, aerospace, and oil & gas industries."}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","@id":"https://garittenhouse.com#business","name":"G.A. Rittenhouse","url":"https://garittenhouse.com","logo":"https://garittenhouse.com/shared/logo-orange.png","image":"https://garittenhouse.com/shared/logo-orange.png","description":"Industrial asset recovery, demilitarization, and site services for manufacturers, defense contractors, and energy companies.","priceRange":"$$$$"}</script>
+
+    <meta name="description" content="Plant decommissioning, industrial asset recovery, demolition and demilitarization. We buy and clear retired industrial equipment across the Gulf Coast and nationwide.">
+    
+    <!-- Fonts -->
+    <link rel="preload" as="font" type="font/woff2" href="/shared/fonts/bebas-neue-400-latin.woff2" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/shared/fonts/barlow-400-latin.woff2" crossorigin>
+    <link rel="stylesheet" href="/shared/fonts/fonts.css">
+    
+    <style>
+        :root {
+            --gar-orange: #E86A17;
+            --gar-orange-light: #F58220;
+            --gar-orange-dark: #C45A12;
+            --gar-black: #0A0A0A;
+            --gar-charcoal: #1A1A1A;
+            --gar-gray: #2D2D2D;
+            --gar-light-gray: #E5E5E5;
+            --gar-white: #FFFFFF;
+            --font-display: 'Bebas Neue', sans-serif;
+            --font-body: 'Barlow', sans-serif;
+            --font-condensed: 'Barlow Condensed', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--gar-black);
+            color: var(--gar-white);
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        /* Animated Background Pattern */
+        .bg-pattern {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.03;
+            background-image: 
+                repeating-linear-gradient(
+                    45deg,
+                    transparent,
+                    transparent 50px,
+                    var(--gar-orange) 50px,
+                    var(--gar-orange) 52px
+                );
+        }
+
+        /* Header */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            padding: 1.5rem 3rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: linear-gradient(180deg, rgba(10,10,10,0.95) 0%, rgba(10,10,10,0) 100%);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo img {
+            height: 80px;
+            width: auto;
+        }
+
+        .header-cta {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .header-phone {
+            font-family: var(--font-condensed);
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: var(--gar-orange);
+            text-decoration: none;
+            letter-spacing: 0.05em;
+        }
+
+        .header-btn {
+            padding: 0.75rem 1.5rem;
+            background: var(--gar-orange);
+            color: var(--gar-black);
+            text-decoration: none;
+            font-family: var(--font-condensed);
+            font-weight: 700;
+            font-size: 0.9rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            border: 2px solid var(--gar-orange);
+            transition: all 0.3s ease;
+        }
+
+        .header-btn:hover {
+            background: transparent;
+            color: var(--gar-orange);
+        }
+
+        /* Hero Section - Split Layout */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            padding: 8rem 3rem 4rem;
+            z-index: 1;
+            gap: 4rem;
+        }
+
+        .hero-content {
+            max-width: 700px;
+        }
+
+        .hero-tagline {
+            font-family: var(--font-condensed);
+            font-size: 1rem;
+            font-weight: 600;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            color: var(--gar-orange);
+            margin-bottom: 1.5rem;
+            opacity: 0;
+            animation: slideUp 0.8s ease forwards;
+            animation-delay: 0.2s;
+        }
+
+        .hero-title {
+            font-family: var(--font-display);
+            font-size: clamp(3rem, 8vw, 6rem);
+            line-height: 0.95;
+            letter-spacing: 0.02em;
+            margin-bottom: 1rem;
+            opacity: 0;
+            animation: slideUp 0.8s ease forwards;
+            animation-delay: 0.4s;
+        }
+
+        .hero-title .highlight {
+            color: var(--gar-orange);
+        }
+
+        .hero-subtitle {
+            font-family: var(--font-display);
+            font-size: clamp(1.5rem, 4vw, 2.5rem);
+            letter-spacing: 0.05em;
+            color: var(--gar-light-gray);
+            margin-bottom: 1.5rem;
+            opacity: 0;
+            animation: slideUp 0.8s ease forwards;
+            animation-delay: 0.5s;
+        }
+
+        .hero-description {
+            font-family: var(--font-body);
+            font-size: 1.15rem;
+            font-weight: 400;
+            line-height: 1.6;
+            color: var(--gar-light-gray);
+            max-width: 550px;
+            margin-bottom: 2.5rem;
+            opacity: 0;
+            animation: slideUp 0.8s ease forwards;
+            animation-delay: 0.6s;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            opacity: 0;
+            animation: slideUp 0.8s ease forwards;
+            animation-delay: 0.8s;
+        }
+
+        .hero-media {
+            -webkit-mask-image: linear-gradient(to right, transparent 0%, black 5%, black 95%, transparent 100%), linear-gradient(to bottom, transparent 0%, black 5%, black 95%, transparent 100%);
+            -webkit-mask-composite: source-in;
+            mask-image: linear-gradient(to right, transparent 0%, black 5%, black 95%, transparent 100%), linear-gradient(to bottom, transparent 0%, black 5%, black 95%, transparent 100%);
+            mask-composite: intersect;
+            position: relative;
+            width: 100%;
+            height: 500px;
+            border: none;
+            overflow: hidden;
+            opacity: 0;
+            animation: fadeIn 1s ease forwards;
+            animation-delay: 0.6s;
+        }
+
+        .hero-image-zoom {
+            animation: kenburns 20s ease-in-out infinite;
+        }
+
+        @keyframes kenburns {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        .hero-media video,
+        .hero-media img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .hero-media::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(232, 106, 23, 0.1) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .hero-media-badge {
+            position: absolute;
+            bottom: 1.5rem;
+            left: 1.5rem;
+            background: var(--gar-orange);
+            color: var(--gar-black);
+            padding: 0.75rem 1.25rem;
+            font-family: var(--font-condensed);
+            font-weight: 700;
+            font-size: 0.85rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            z-index: 2;
+        }
+
+        .btn-primary {
+            padding: 1rem 2.5rem;
+            background: var(--gar-orange);
+            color: var(--gar-black);
+            text-decoration: none;
+            font-family: var(--font-condensed);
+            font-weight: 700;
+            font-size: 1rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            border: 2px solid var(--gar-orange);
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .btn-primary:hover {
+            background: var(--gar-orange-dark);
+            border-color: var(--gar-orange-dark);
+            transform: translateX(5px);
+        }
+
+        .btn-secondary {
+            padding: 1rem 2.5rem;
+            background: transparent;
+            color: var(--gar-white);
+            text-decoration: none;
+            font-family: var(--font-condensed);
+            font-weight: 700;
+            font-size: 1rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            border: 2px solid var(--gar-white);
+            transition: all 0.3s ease;
+        }
+
+        .btn-secondary:hover {
+            background: var(--gar-white);
+            color: var(--gar-black);
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+            opacity: 0;
+            animation: fadeIn 1s ease forwards, bounce 2s ease-in-out infinite;
+            animation-delay: 1.5s, 2s;
+        }
+
+        .scroll-indicator span {
+            font-family: var(--font-condensed);
+            font-size: 0.75rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gar-light-gray);
+        }
+
+        .scroll-indicator .arrow {
+            width: 20px;
+            height: 30px;
+            border: 2px solid var(--gar-orange);
+            border-radius: 10px;
+            position: relative;
+        }
+
+        .scroll-indicator .arrow::after {
+            content: '';
+            position: absolute;
+            top: 6px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 4px;
+            height: 8px;
+            background: var(--gar-orange);
+            border-radius: 2px;
+            animation: scrollDot 1.5s ease-in-out infinite;
+        }
+
+        /* Section Styles */
+        .section {
+            position: relative;
+            padding: 6rem 3rem;
+            z-index: 1;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-label {
+            font-family: var(--font-condensed);
+            font-size: 0.9rem;
+            font-weight: 600;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            color: var(--gar-orange);
+            margin-bottom: 1rem;
+        }
+
+        .section-title {
+            font-family: var(--font-display);
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            letter-spacing: 0.02em;
+        }
+
+        /* Services Grid */
+        .services-section {
+            background: linear-gradient(180deg, var(--gar-black) 0%, var(--gar-charcoal) 100%);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 1.5rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .service-card {
+            position: relative;
+            background: var(--gar-gray);
+            border: 1px solid rgba(255,255,255,0.1);
+            padding: 2.5rem;
+            text-decoration: none;
+            color: var(--gar-white);
+            overflow: hidden;
+            transition: all 0.4s ease;
+            display: flex;
+            flex-direction: column;
+            min-height: 320px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .service-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(180deg, rgba(10, 10, 10, 0.85) 0%, rgba(10, 10, 10, 0.75) 50%, rgba(10, 10, 10, 0.9) 100%);
+            z-index: 1;
+            transition: background 0.4s ease;
+        }
+
+        .service-card > * {
+            position: relative;
+            z-index: 2;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 0;
+            background: var(--gar-orange);
+            transition: height 0.4s ease;
+            z-index: 3;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--gar-orange);
+        }
+
+        .service-card:hover::after {
+            background: linear-gradient(180deg, rgba(232, 106, 23, 0.15) 0%, rgba(10, 10, 10, 0.8) 30%, rgba(10, 10, 10, 0.9) 100%);
+        }
+
+        .service-card:hover::before {
+            height: 100%;
+        }
+
+        .service-card--asset-recovery { background-image: url('/shared/img/industrial-asset-recovery-800.webp'); }
+        .service-card--recycling { background-image: url('/shared/img/industrial-recycling-800.webp?v=2'); }
+        .service-card--demolition { background-image: url('/shared/img/industrial-demolition-800.webp?v=2'); }
+        .service-card--transportation { background-image: url('/shared/img/heavy-transportation-800.webp?v=2'); }
+        .service-card--consulting { background-image: url('/shared/img/industrial-consulting-800.webp'); }
+        .service-card--demilitarization { background-image: url('/shared/img/demilitarization-services-800.webp?v=2'); }
+
+        .service-icon {
+            width: 60px;
+            height: 60px;
+            margin-bottom: 1.5rem;
+            color: var(--gar-orange);
+        }
+
+        .service-card h3 {
+            font-family: var(--font-display);
+            font-size: 1.75rem;
+            letter-spacing: 0.05em;
+            margin-bottom: 1rem;
+        }
+
+        .service-card p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: var(--gar-light-gray);
+            flex-grow: 1;
+        }
+
+        .service-card .card-arrow {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-family: var(--font-condensed);
+            font-weight: 600;
+            font-size: 0.9rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--gar-orange);
+            margin-top: 1.5rem;
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover .card-arrow {
+            transform: translateX(10px);
+        }
+
+        /* Industries Section */
+        .industries-section {
+            background: var(--gar-charcoal);
+        }
+
+        .industries-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .industry-card {
+            position: relative;
+            background: var(--gar-black);
+            border: 1px solid rgba(255,255,255,0.1);
+            padding: 3rem 2rem;
+            text-decoration: none;
+            color: var(--gar-white);
+            text-align: center;
+            overflow: hidden;
+            transition: all 0.4s ease;
+        }
+
+        .industry-card::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--gar-orange);
+            transform: scaleX(0);
+            transition: transform 0.4s ease;
+        }
+
+        .industry-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--gar-orange);
+        }
+
+        .industry-card:hover::after {
+            transform: scaleX(1);
+        }
+
+        .industry-icon {
+            width: 70px;
+            height: 70px;
+            margin: 0 auto 1.5rem;
+            color: var(--gar-orange);
+        }
+
+        .industry-card h3 {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.75rem;
+        }
+
+        .industry-card p {
+            font-size: 0.9rem;
+            color: var(--gar-light-gray);
+            line-height: 1.5;
+        }
+
+        /* Stats Section */
+        .stats-section {
+            background: var(--gar-orange);
+            padding: 4rem 3rem;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 3rem;
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .stat-item h4 {
+            font-family: var(--font-display);
+            font-size: 4rem;
+            color: var(--gar-black);
+            line-height: 1;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-item p {
+            font-family: var(--font-condensed);
+            font-size: 1rem;
+            font-weight: 600;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--gar-charcoal);
+        }
+
+        /* Newsletter Section */
+        .newsletter-section {
+            background: var(--gar-charcoal);
+            padding: 5rem 3rem;
+            text-align: center;
+        }
+
+        .newsletter-content {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .newsletter-content h2 {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 5vw, 3rem);
+            margin-bottom: 1rem;
+        }
+
+        .newsletter-content p {
+            font-size: 1.1rem;
+            color: var(--gar-light-gray);
+            margin-bottom: 2rem;
+        }
+
+        .newsletter-form {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .newsletter-form input[type="email"] {
+            flex: 1;
+            min-width: 280px;
+            padding: 1rem 1.5rem;
+            background: var(--gar-gray);
+            border: 2px solid rgba(255,255,255,0.1);
+            color: var(--gar-white);
+            font-family: var(--font-body);
+            font-size: 1rem;
+            outline: none;
+            transition: border-color 0.3s ease;
+        }
+
+        .newsletter-form input[type="email"]::placeholder {
+            color: var(--gar-light-gray);
+        }
+
+        .newsletter-form input[type="email"]:focus {
+            border-color: var(--gar-orange);
+        }
+
+        .newsletter-form button {
+            padding: 1rem 2rem;
+            background: var(--gar-orange);
+            color: var(--gar-black);
+            border: 2px solid var(--gar-orange);
+            font-family: var(--font-condensed);
+            font-weight: 700;
+            font-size: 1rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .newsletter-form button:hover {
+            background: var(--gar-orange-dark);
+            border-color: var(--gar-orange-dark);
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--gar-black);
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding: 4rem 3rem 2rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr repeat(3, 1fr);
+            gap: 3rem;
+            max-width: 1400px;
+            margin: 0 auto 3rem;
+        }
+
+        .footer-brand h3 {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            letter-spacing: 0.1em;
+            margin-bottom: 1rem;
+        }
+
+        .footer-brand p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: var(--gar-light-gray);
+            max-width: 300px;
+        }
+
+        .footer-col h4 {
+            font-family: var(--font-condensed);
+            font-weight: 700;
+            font-size: 0.9rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--gar-orange);
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-col a {
+            color: var(--gar-light-gray);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.3s ease;
+        }
+
+        .footer-col a:hover {
+            color: var(--gar-orange);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .footer-bottom p {
+            font-size: 0.85rem;
+            color: var(--gar-light-gray);
+        }
+
+        .footer-legal {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .footer-legal a {
+            font-size: 0.85rem;
+            color: var(--gar-light-gray);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-legal a:hover {
+            color: var(--gar-orange);
+        }
+
+        /* Animations */
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateX(-50%) translateY(0); }
+            50% { transform: translateX(-50%) translateY(10px); }
+        }
+
+        @keyframes scrollDot {
+            0%, 100% { transform: translateX(-50%) translateY(0); opacity: 1; }
+            50% { transform: translateX(-50%) translateY(10px); opacity: 0.3; }
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .hero {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .hero-content {
+                max-width: 100%;
+            }
+            
+            .hero-description {
+                max-width: 100%;
+                margin-left: auto;
+                margin-right: auto;
+            }
+            
+            .hero-cta {
+                justify-content: center;
+            }
+            
+            .hero-media {
+            -webkit-mask-image: linear-gradient(to right, transparent 0%, black 5%, black 95%, transparent 100%), linear-gradient(to bottom, transparent 0%, black 5%, black 95%, transparent 100%);
+            -webkit-mask-composite: source-in;
+            mask-image: linear-gradient(to right, transparent 0%, black 5%, black 95%, transparent 100%), linear-gradient(to bottom, transparent 0%, black 5%, black 95%, transparent 100%);
+            mask-composite: intersect;
+                height: 400px;
+                max-width: 600px;
+                margin: 0 auto;
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header {
+                padding: 1rem 1.5rem;
+            }
+
+            .logo img {
+                height: 60px;
+            }
+
+            .header-cta {
+                display: none;
+            }
+
+            .hero {
+                padding: 6rem 1.5rem 4rem;
+            }
+
+            .hero-media {
+            -webkit-mask-image: linear-gradient(to right, transparent 0%, black 5%, black 95%, transparent 100%), linear-gradient(to bottom, transparent 0%, black 5%, black 95%, transparent 100%);
+            -webkit-mask-composite: source-in;
+            mask-image: linear-gradient(to right, transparent 0%, black 5%, black 95%, transparent 100%), linear-gradient(to bottom, transparent 0%, black 5%, black 95%, transparent 100%);
+            mask-composite: intersect;
+                height: 300px;
+            }
+
+            .section {
+                padding: 4rem 1.5rem;
+            }
+
+            .services-grid,
+            .industries-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .footer-brand p {
+                max-width: 100%;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .newsletter-form {
+                flex-direction: column;
+            }
+            
+            .newsletter-form input[type="email"] {
+                min-width: 100%;
+            }
+        }
+
+        /* Mobile Menu */
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0.5rem;
+        }
+
+        .mobile-menu-btn span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background: var(--gar-white);
+            margin: 6px 0;
+            transition: all 0.3s ease;
+        }
+
+        @media (max-width: 768px) {
+            .mobile-menu-btn {
+                display: block;
+            }
+        }
+    
+/* ── Mobile navigation ─────────────────────────────────────────────────────
+   .nav is display:none under 1024px, so without this the site has no navigation
+   at all on phones and tablets. The hamburger reveals the existing .nav rather
+   than duplicating the links. */
+@media (max-width: 1024px) {
+    .header { position: relative; }
+    .mobile-menu-btn { display: block; background: none; border: none; cursor: pointer; padding: .5rem; }
+    .mobile-menu-btn span { display: block; width: 24px; height: 2px; margin: 5px 0;
+        background: var(--gar-white, #fff); transition: transform .2s ease, opacity .2s ease; }
+    .header.menu-open .mobile-menu-btn span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .header.menu-open .mobile-menu-btn span:nth-child(2) { opacity: 0; }
+    .header.menu-open .mobile-menu-btn span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .header.menu-open .nav {
+        display: flex; flex-direction: column;
+        position: absolute; top: 100%; left: 0; right: 0;
+        background: var(--gar-black, #0A0A0A);
+        border-top: 1px solid rgba(255,255,255,.10);
+        padding: .5rem 1.5rem 1.25rem;
+        z-index: 60;
+    }
+    .header.menu-open .nav a {
+        padding: .95rem 0;
+        border-bottom: 1px solid rgba(255,255,255,.07);
+        font-family: var(--font-condensed, inherit);
+        letter-spacing: .06em;
+        text-transform: uppercase;
+    }
+    .header.menu-open .nav a:last-child { border-bottom: none; }
+}
+
+@media (max-width: 1024px) {
+    /* the desktop nav uses a large gap for a horizontal row; as a stacked panel
+       that leaves the links floating far apart */
+    .header.menu-open .nav { gap: 0 !important; align-items: stretch !important; }
+    .header.menu-open .nav a { text-align: left; margin: 0 !important; }
+}
+
+        /* Nav styling for the homepages, which do NOT load /shared/styles.css and so
+           had no .nav rules at all — the injected links rendered as raw blue anchors.
+           Mirrors the shared sheet: horizontal on desktop, hidden behind the hamburger
+           under 1024px. */
+        .header .nav {
+            display: flex;
+            gap: 1.75rem;
+            align-items: center;
+            margin-left: auto;
+            margin-right: 1.5rem;
+        }
+        .header .nav a {
+            color: var(--gar-white, #fff);
+            text-decoration: none;
+            font-family: var(--font-condensed, inherit);
+            font-size: .92rem;
+            letter-spacing: .08em;
+            text-transform: uppercase;
+            white-space: nowrap;
+            transition: color .18s ease;
+        }
+        .header .nav a:hover { color: var(--gar-orange, #E86A17); }
+
+        @media (max-width: 1024px) {
+            .header .nav { display: none; }
+            .header.menu-open .nav {
+                display: flex; flex-direction: column; gap: 0;
+                position: absolute; top: 100%; left: 0; right: 0;
+                margin: 0;
+                background: var(--gar-black, #0A0A0A);
+                border-top: 1px solid rgba(255,255,255,.10);
+                padding: .5rem 1.5rem 1.25rem;
+                z-index: 60;
+            }
+            .header.menu-open .nav a {
+                padding: .95rem 0;
+                border-bottom: 1px solid rgba(255,255,255,.07);
+            }
+            .header.menu-open .nav a:last-child { border-bottom: none; }
+        }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KMLFR3CJ0Q"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-KMLFR3CJ0Q');</script>
+</head>
+<body>
+    <div class="bg-pattern"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <img src="/shared/logo-white.png" alt="G.A. Rittenhouse">
+        </div>
+        <nav class="nav" id="site-nav"><a href="/plant-decommissioning/">Decommissioning</a><a href="/asset-recovery/">Asset Recovery</a><a href="/demilitarization/">Demilitarization</a><a href="/industries/">Industries</a><a href="/recoverable/">Platform</a><a href="/insights/">Insights</a><a href="https://gar-usa.com/contact/">Contact</a></nav>
+        <div class="header-cta">
+            <a href="tel:+13466800202" class="header-phone">346.680.0202</a>
+            <a href="https://gar-usa.com/contact/" class="header-btn">Get Quote</a>
+        </div>
+        <button class="mobile-menu-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <p class="hero-tagline">Bringing It Full Circle</p>
+            <h1 class="hero-title">
+                    PLANT<br>
+                    <span class="highlight">DECOMMISSIONING</span>
+                </h1>
+            <p class="hero-subtitle">INDUSTRIAL ASSET RECOVERY &amp; SITE CLEARANCE</p>
+            <p class="hero-description">
+                We clear retired plant &mdash; equipment, substations, whole sites. What has a second life we resell; what does not goes to our own furnaces at <a href="https://gar-usa.com/" style="color:var(--gar-orange);">GAR Metals</a>, which is why we can price work other contractors walk away from.
+            </p>
+            <div class="hero-cta">
+                <a href="#services" class="btn-primary">
+                    Our Services
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+                <a href="#industries" class="btn-secondary">Industries We Serve</a>
+            </div>
+        </div>
+        <div class="hero-media">
+            <img src="/shared/img/gh-decommissioning-1200.webp" alt="Industrial machinery" width="1200" height="801" fetchpriority="high" decoding="async" class="hero-image-zoom">
+                
+                
+            
+            <div class="hero-media-badge">Full-Service Industrial Partner</div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="arrow"></div>
+        </div>
+    </section>
+<section class="proof">
+  <div class="proof-grid">
+    <div class="proof-item"><span class="proof-num">50+</span><span class="proof-lab">Plants liquidated worldwide</span></div>
+    <div class="proof-item"><span class="proof-num">100,000+</span><span class="proof-lab">Tons handled annually</span></div>
+    <div class="proof-item"><span class="proof-num">100+</span><span class="proof-lab">Years combined experience</span></div>
+    <div class="proof-item"><span class="proof-num">$7M</span><span class="proof-lab">Liability cover &mdash; $2M general, $5M umbrella</span></div>
+    <div class="proof-item"><span class="proof-num">OSHA</span><span class="proof-lab">&amp; HAZWOPER trained crews</span></div>
+  </div>
+</section>
+<section class="gar-division" style="background:var(--gar-orange,#E86A17);padding:1.6rem 3rem;position:relative;z-index:3;">
+  <div class="container" style="text-align:center;">
+    <p style="margin:0;font-size:1.02rem;color:#1A1A1A;font-weight:500;line-height:1.5;">
+      The plant decommissioning and asset recovery division of <a href="https://gar-usa.com/" style="color:#1A1A1A;text-decoration:underline;">G.A. Rittenhouse&rsquo;s furnace operations</a>.
+      Equipment we recover that cannot be re-sold is melted into new metal &mdash;
+      which is why we can price work other contractors walk away from.
+    </p>
+  </div>
+</section>
+
+
+    <!-- Services Section -->
+    <section class="section services-section" id="services">
+        <div class="section-header">
+            <p class="section-label">What We Do</p>
+            <h2 class="section-title">OUR SERVICES</h2>
+        </div>
+        <div class="services-grid">
+            <a href="/asset-recovery/" class="service-card service-card--asset-recovery">
+                <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    <path d="M9 12l2 2 4-4"/>
+                </svg>
+                <h3>ASSET RECOVERY</h3>
+                <p>Turn surplus capital equipment into revenue. We acquire, refurbish, and resell industrial machinery and equipment to maximize your return on idle assets.</p>
+                <span class="card-arrow">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </a>
+            <a href="/recycling/" class="service-card service-card--recycling">
+                <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                </svg>
+                <h3>RECYCLING</h3>
+                <p>Environmentally responsible processing of industrial materials including metals, electronics, and hazardous materials with full regulatory compliance.</p>
+                <span class="card-arrow">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </a>
+            <a href="/demolition/" class="service-card service-card--demolition">
+                <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                </svg>
+                <h3>DEMOLITION</h3>
+                <p>Complete facility decommissioning and demolition services. From selective dismantlement to total site clearance with safety-first methodology.</p>
+                <span class="card-arrow">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </a>
+            <a href="/heavy-transportation/" class="service-card service-card--transportation">
+                <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M8 17h8M8 17a2 2 0 11-4 0m4 0a2 2 0 10-4 0m12 0a2 2 0 11-4 0m4 0a2 2 0 10-4 0"/>
+                    <path d="M3 12V7a1 1 0 011-1h10a1 1 0 011 1v5m-12 0h12m-12 0v5a1 1 0 001 1h1m10-6h3l3 4v4a1 1 0 01-1 1h-1"/>
+                </svg>
+                <h3>TRANSPORTATION</h3>
+                <p>Specialized logistics for heavy equipment and industrial materials. Rigging, hauling, and freight services with permits and compliance handled.</p>
+                <span class="card-arrow">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </a>
+            <a href="/consulting/" class="service-card service-card--consulting">
+                <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                </svg>
+                <h3>CONSULTING</h3>
+                <p>Expert guidance on asset management, facility planning, decommissioning strategy, and regulatory compliance for complex industrial operations.</p>
+                <span class="card-arrow">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </a>
+            <a href="/demilitarization/" class="service-card service-card--demilitarization">
+                <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                </svg>
+                <h3>DEMILITARIZATION</h3>
+                <p>Controlled demilitarization and disposal of defense-related equipment, using our documented process with full documentation and chain of custody.</p>
+                <span class="card-arrow">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Industries Section -->
+    <section class="section industries-section" id="industries">
+        <div class="section-header">
+            <p class="section-label">Who We Serve</p>
+            <h2 class="section-title">INDUSTRIES</h2>
+        </div>
+        <div class="industries-grid">
+            <a href="/manufacturing/" class="industry-card">
+                <svg class="industry-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                </svg>
+                <h3>MANUFACTURING</h3>
+                <p>Plant closures, equipment liquidation, and facility transitions</p>
+            </a>
+            <a href="/ammunition/" class="industry-card">
+                <svg class="industry-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                </svg>
+                <h3>AMMUNITION</h3>
+                <p>Specialized handling and disposal of munitions-related assets</p>
+            </a>
+            <a href="/aerospace/" class="industry-card">
+                <svg class="industry-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/>
+                </svg>
+                <h3>AEROSPACE</h3>
+                <p>Defense contractor surplus and aerospace manufacturing equipment</p>
+            </a>
+            <a href="/oil-and-gas/" class="industry-card">
+                <svg class="industry-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/>
+                    <path d="M9.879 16.121A3 3 0 1012.015 11L11 14H9c0 .768.293 1.536.879 2.121z"/>
+                </svg>
+                <h3>OIL & GAS</h3>
+                <p>Refinery decommissioning and energy sector asset recovery</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <h4>50+</h4>
+                <p>Industry Experts</p>
+            </div>
+            <div class="stat-item">
+                <h4>500M+</h4>
+                <p>Assets Recovered</p>
+            </div>
+            <div class="stat-item">
+                <h4>2500+</h4>
+                <p>Projects Completed</p>
+            </div>
+            <div class="stat-item">
+                <h4>100%</h4>
+                <p>Compliance Record</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section" id="newsletter">
+        <div class="newsletter-content">
+            <p class="section-label">Stay Updated</p>
+            <h2>JOIN OUR NEWSLETTER</h2>
+            <p>Get industry insights, market updates, and exclusive offers delivered to your inbox.</p>
+            <form class="newsletter-form" id="newsletter-form">
+                <input type="email" name="email" placeholder="Enter your email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>G.A. RITTENHOUSE</h3>
+                <p>The plant decommissioning and asset recovery division of G.A. Rittenhouse&rsquo;s furnace operations.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul><li><a href="/plant-decommissioning/">Plant Decommissioning</a></li><li><a href="/asset-recovery/">Asset Recovery</a></li><li><a href="/demilitarization/">Demilitarization</a></li><li><a href="/consulting/">Consulting</a></li></ul>
+            </div>
+            <div class="footer-col"><h4>Furnace Operations</h4><ul><li><a href="https://gar-usa.com/smelting/">Smelting</a></li><li><a href="https://gar-usa.com/metals/">Metals We Buy</a></li><li><a href="https://gar-usa.com/recycling/">Recycling</a></li><li><a href="https://gar-usa.com/heavy-transportation/">Transportation</a></li></ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="/about">About Us</a></li>
+                    <li><a href="/insights/">Insights</a></li>
+                    <li><a href="/careers">Careers</a></li>
+                    <li><a href="/contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025-2026 G.A. Rittenhouse, LLC. All rights reserved.</p>
+            <div class="footer-legal">
+                <a href="/privacy">Privacy Policy</a>
+                <a href="/terms">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Intersection Observer for animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        document.querySelectorAll('.service-card, .industry-card').forEach((card, index) => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(30px)';
+            card.style.transition = `opacity 0.6s ease ${index * 0.1}s, transform 0.6s ease ${index * 0.1}s`;
+            observer.observe(card);
+        });
+
+        // Counter animation
+        const animateCounter = (element, target, duration = 2000) => {
+            let start = 0;
+            const increment = target / (duration / 16);
+            const suffix = element.textContent.replace(/[0-9,]/g, '');
+            const updateCounter = () => {
+                start += increment;
+                if (start < target) {
+                    element.textContent = Math.floor(start).toLocaleString() + suffix;
+                    requestAnimationFrame(updateCounter);
+                } else {
+                    element.textContent = target.toLocaleString() + suffix;
+                }
+            };
+            updateCounter();
+        };
+
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    document.querySelectorAll('.stat-item h4').forEach(stat => {
+                        const number = parseInt(stat.textContent.replace(/[^0-9]/g, ''));
+                        if (number && !stat.classList.contains('animated')) {
+                            stat.classList.add('animated');
+                            animateCounter(stat, number);
+                        }
+                    });
+                    statsObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        const statsSection = document.querySelector('.stats-section');
+        if (statsSection) statsObserver.observe(statsSection);
+
+        // Newsletter form - placeholder for Monday.com integration
+        document.getElementById('newsletter-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = this.querySelector('input[name="email"]').value;
+            // TODO: Replace with Monday.com webhook
+            alert('Thanks for subscribing! We\'ll be in touch.');
+            this.reset();
+        });
+    </script>
+    <script src="/shared/menu.js?v=1" defer></script>
+</body>
+</html>

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITAR Compliance in Demilitarization: A Defense Contractor's Guide | G.A. Rittenhouse</title>
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="apple-touch-icon" href="/favicon.png">
+    <meta name="description" content="How ITAR shapes demilitarization workflows for defense contractors. Chain-of-custody, disposition documentation, and the audit checkpoints most vendors miss.">
+    <meta name="keywords" content="ITAR compliance demilitarization, defense contractor asset disposition, ITAR controlled equipment disposal, ATF chain of custody, USML disposition, defense article destruction">
+    <link rel="canonical" href="https://garittenhouse.com/insights/itar-compliance-demilitarization-defense-contractors/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="G.A. Rittenhouse">
+    <meta property="og:url" content="https://garittenhouse.com/insights/itar-compliance-demilitarization-defense-contractors/">
+    <meta property="og:title" content="ITAR Compliance in Demilitarization: A Defense Contractor's Guide | G.A. Rittenhouse">
+    <meta property="og:description" content="How ITAR shapes demilitarization workflows for defense contractors. Chain-of-custody, disposition documentation, and the audit checkpoints most vendors miss.">
+    <meta property="og:image" content="https://gar-usa.com/shared/logo-orange.png">
+    <meta property="og:image:alt" content="G.A. Rittenhouse — Industrial Services">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ITAR Compliance in Demilitarization: A Defense Contractor's Guide | G.A. Rittenhouse">
+    <meta name="twitter:description" content="How ITAR shapes demilitarization workflows for defense contractors. Chain-of-custody, disposition documentation, and the audit checkpoints most vendors miss.">
+    <meta name="twitter:image" content="https://gar-usa.com/shared/logo-orange.png">
+    <meta name="robots" content="index, follow">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"ITAR Compliance in  Demilitarization  A Defense Contractor's Guide","description":"How ITAR shapes demilitarization workflows for defense contractors. Chain-of-custody, disposition documentation, and the audit checkpoints most vendors miss .","datePublished":"2026-07-06","dateModified":"2026-07-06","author":{"@type":"Organization","name":"G.A. Rittenhouse","url":"https://gar-usa.com"},"publisher":{"@id":"https://gar-usa.com#organization"},"image":"https://gar-usa.com/shared/logo-orange.png","mainEntityOfPage":"https://garittenhouse.com/insights/itar-compliance-demilitarization-defense-contractors/","keywords":"ITAR compliance demilitarization, defense contractor asset disposition, ITAR controlled equipment disposal, ATF chain of custody, USML disposition, defense article destruction"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does ITAR apply to demilitarization of dual-use items?","acceptedAnswer":{"@type":"Answer","text":"Depends on jurisdiction determination. Dual-use items typically fall under Commerce's EAR, not ITAR. Specific articles can be subject to either regime depending on classification."}},{"@type":"Question","name":"Can ITAR-controlled equipment be exported for destruction?","acceptedAnswer":{"@type":"Answer","text":"Only under a valid export license. Sending controlled articles offshore for destruction without prior authorization is one of the fastest ways to trigger a DDTC enforcement action."}},{"@type":"Question","name":"How long should ITAR demilitarization records be retained?","acceptedAnswer":{"@type":"Answer","text":"ITAR generally requires a 5-year retention period for many records categories, and DFARS and specific contract clauses can extend that."}},{"@type":"Question","name":"What's the difference between demilitarization and destruction?","acceptedAnswer":{"@type":"Answer","text":"Destruction is a physical act. Demilitarization is a legal standard \u2014 the article rendered permanently unusable for its military purpose."}},{"@type":"Question","name":"Does the vendor's own licensing satisfy the client's ITAR obligations?","acceptedAnswer":{"@type":"Answer","text":"No. The client remains responsible for compliance. Using a licensed vendor is necessary but not sufficient."}},{"@type":"Question","name":"Do we need to notify DDTC before demilitarizing ITAR-controlled inventory?","acceptedAnswer":{"@type":"Answer","text":"Not usually for domestic destruction of previously-manufactured articles, but specific scenarios can trigger notification obligations."}}]}</script>
+    <link rel="preload" as="font" type="font/woff2" href="/shared/fonts/bebas-neue-400-latin.woff2" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/shared/fonts/barlow-400-latin.woff2" crossorigin>
+    <link rel="stylesheet" href="/shared/fonts/fonts.css?v=2">
+
+
+    <style>
+        :root {
+            --gar-orange: #E86A17; --gar-orange-light: #F58220; --gar-orange-dark: #C45A12;
+            --gar-black: #0A0A0A; --gar-charcoal: #1A1A1A; --gar-gray: #2D2D2D;
+            --gar-light-gray: #E5E5E5; --gar-white: #FFFFFF;
+            --font-display: 'Bebas Neue', sans-serif;
+            --font-body: 'Barlow', sans-serif;
+            --font-condensed: 'Barlow Condensed', sans-serif;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: var(--font-body); background: var(--gar-black); color: var(--gar-white); line-height: 1.6; overflow-x: hidden; }
+        .bg-pattern { position: fixed; inset: 0; background-image: linear-gradient(rgba(232,106,23,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(232,106,23,0.03) 1px, transparent 1px); background-size: 60px 60px; pointer-events: none; z-index: 0; }
+        .header { position: sticky; top: 0; z-index: 100; display: flex; justify-content: space-between; align-items: center; padding: 1.25rem 3rem; background: rgba(10,10,10,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(232,106,23,0.15); }
+        .header .logo img { height: 44px; }
+        .header-cta { display: flex; align-items: center; gap: 1.5rem; }
+        .header-phone { color: var(--gar-white); text-decoration: none; font-family: var(--font-condensed); font-weight: 600; letter-spacing: 0.05em; }
+        .header-btn { background: var(--gar-orange); color: var(--gar-white); text-decoration: none; padding: 0.7rem 1.4rem; font-family: var(--font-condensed); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; transition: background 0.2s; }
+        .header-btn:hover { background: var(--gar-orange-dark); }
+        .article-hero { position: relative; z-index: 1; padding: 5rem 3rem 3rem; max-width: 900px; margin: 0 auto; }
+        .article-eyebrow { display: inline-block; font-family: var(--font-condensed); font-size: 0.85rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gar-orange); padding: 0.4rem 0.9rem; border: 1px solid var(--gar-orange); margin-bottom: 1.5rem; }
+        .article-title { font-family: var(--font-display); font-size: clamp(2.25rem, 5.5vw, 4rem); line-height: 1.02; letter-spacing: 0.01em; margin-bottom: 1.25rem; }
+        .article-title .highlight { color: var(--gar-orange); }
+        .article-lede { font-size: 1.2rem; color: rgba(255,255,255,0.75); max-width: 720px; margin-bottom: 2rem; }
+        .article-meta { display: flex; gap: 1.5rem; flex-wrap: wrap; font-family: var(--font-condensed); font-size: 0.9rem; color: rgba(255,255,255,0.55); padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.1); }
+        .article-meta strong { color: var(--gar-white); font-weight: 600; }
+        .article-body { position: relative; z-index: 1; max-width: 780px; margin: 0 auto; padding: 3rem 3rem 5rem; }
+        .article-body h2 { font-family: var(--font-display); font-size: 2rem; letter-spacing: 0.02em; margin-top: 3rem; margin-bottom: 1rem; color: var(--gar-white); }
+        .article-body h2:first-child { margin-top: 0; }
+        .article-body h3 { font-family: var(--font-condensed); font-size: 1.35rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--gar-orange); margin-top: 2rem; margin-bottom: 0.75rem; }
+        .article-body p { font-size: 1.05rem; color: rgba(255,255,255,0.82); margin-bottom: 1.25rem; }
+        .article-body p strong { color: var(--gar-white); }
+        .article-body ul, .article-body ol { list-style: none; padding: 0; margin: 1rem 0 1.5rem; }
+        .article-body ul li, .article-body ol li { font-size: 1.05rem; color: rgba(255,255,255,0.82); padding-left: 1.75rem; position: relative; margin-bottom: 0.85rem; }
+        .article-body ul li::before { content: ""; position: absolute; left: 0; top: 0.65em; width: 8px; height: 8px; background: var(--gar-orange); }
+        .article-body ol { counter-reset: gar-ol; }
+        .article-body ol li { counter-increment: gar-ol; }
+        .article-body ol li::before { content: counter(gar-ol) "."; position: absolute; left: 0; top: 0; color: var(--gar-orange); font-family: var(--font-condensed); font-weight: 700; font-size: 1.1rem; width: 1.25rem; }
+        .article-body ul li strong, .article-body ol li strong { color: var(--gar-white); }
+        .article-body a { color: var(--gar-orange); text-decoration: none; border-bottom: 1px solid var(--gar-orange); }
+        .article-body a:hover { color: var(--gar-orange-light); border-color: var(--gar-orange-light); }
+        .article-body table { width: 100%; border-collapse: collapse; margin: 1.75rem 0; font-size: 0.98rem; }
+        .article-body table th { background: var(--gar-charcoal); color: var(--gar-orange); text-align: left; padding: 0.85rem 0.95rem; font-family: var(--font-condensed); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.08em; border-bottom: 2px solid var(--gar-orange); }
+        .article-body table td { padding: 0.85rem 0.95rem; color: rgba(255,255,255,0.82); border-bottom: 1px solid rgba(255,255,255,0.08); vertical-align: top; }
+        .article-body table td strong { color: var(--gar-white); }
+        .cta-card { background: linear-gradient(135deg, var(--gar-charcoal) 0%, var(--gar-gray) 100%); border-left: 4px solid var(--gar-orange); padding: 2.5rem; margin: 3rem 0; }
+        .cta-card h3 { font-family: var(--font-display); font-size: 1.9rem; letter-spacing: 0.02em; text-transform: none; color: var(--gar-white); margin-bottom: 0.75rem; margin-top: 0; }
+        .cta-card p { font-size: 1rem; color: rgba(255,255,255,0.75); margin-bottom: 1.5rem; }
+        .cta-btn { display: inline-block; background: var(--gar-orange); color: var(--gar-white); text-decoration: none; padding: 0.9rem 2rem; font-family: var(--font-condensed); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; transition: background 0.2s; border: none; }
+        .cta-btn:hover { background: var(--gar-orange-dark); }
+        .faq-section { background: var(--gar-charcoal); padding: 2.5rem; margin: 3rem 0 0; border-left: 4px solid var(--gar-orange); }
+        .faq-section h3 { font-family: var(--font-display); font-size: 1.9rem; text-transform: none; color: var(--gar-white); margin-bottom: 1.5rem; margin-top: 0; }
+        .faq-item { padding: 1rem 0; border-bottom: 1px solid rgba(255,255,255,0.08); }
+        .faq-item:last-child { border-bottom: none; }
+        .faq-item h4 { font-family: var(--font-body); font-weight: 600; color: var(--gar-white); font-size: 1.05rem; margin-bottom: 0.5rem; }
+        .faq-item p { color: rgba(255,255,255,0.75); font-size: 0.98rem; margin-bottom: 0; }
+        .post-nav { max-width: 780px; margin: 0 auto; padding: 3rem 3rem 5rem; display: flex; justify-content: space-between; gap: 2rem; border-top: 1px solid rgba(255,255,255,0.1); flex-wrap: wrap; }
+        .post-nav a { color: var(--gar-white); text-decoration: none; font-family: var(--font-condensed); font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; font-size: 0.9rem; }
+        .post-nav a:hover { color: var(--gar-orange); }
+        .footer { position: relative; z-index: 1; background: var(--gar-charcoal); padding: 3rem; border-top: 1px solid rgba(232,106,23,0.15); }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; max-width: 1400px; margin: 0 auto; }
+        .footer-brand h3 { font-family: var(--font-display); font-size: 1.5rem; margin-bottom: 0.75rem; letter-spacing: 0.03em; }
+        .footer-brand p { color: rgba(255,255,255,0.6); font-size: 0.95rem; max-width: 320px; }
+        .footer-col h4 { font-family: var(--font-condensed); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gar-orange); margin-bottom: 1rem; }
+        .footer-col ul { list-style: none; padding: 0; }
+        .footer-col ul li { margin-bottom: 0.6rem; }
+        .footer-col ul li a { color: rgba(255,255,255,0.7); text-decoration: none; font-size: 0.95rem; }
+        .footer-col ul li a:hover { color: var(--gar-white); }
+        .footer-bottom { max-width: 1400px; margin: 2.5rem auto 0; padding-top: 1.75rem; border-top: 1px solid rgba(255,255,255,0.08); display: flex; justify-content: space-between; font-size: 0.85rem; color: rgba(255,255,255,0.5); }
+        @media (max-width: 768px) {
+            .header { padding: 1rem 1.5rem; }
+            .article-hero, .article-body, .post-nav { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+            .footer-bottom { flex-direction: column; gap: 0.75rem; text-align: center; }
+        }
+    
+        /* Banner + in-body figure. These pages carry their own stylesheet and
+           do not link /shared/styles.css, so the rules have to live here. */
+        .article-banner { position: relative; z-index: 1; height: 330px;
+            background-size: cover; background-position: center; margin-bottom: -1rem; }
+        .article-banner::after { content: ''; position: absolute; inset: 0;
+            background: linear-gradient(180deg, rgba(10,10,10,0.55) 0%, rgba(10,10,10,0.35) 45%, rgba(10,10,10,0.92) 100%); }
+        figure.article-figure { margin: 2.5rem 0; }
+        figure.article-figure .fig-img { height: 300px; background-size: cover;
+            background-position: center; border: 1px solid rgba(255,255,255,0.1); }
+        figure.article-figure figcaption { margin-top: 0.7rem; font-family: var(--font-condensed);
+            font-size: 0.9rem; letter-spacing: 0.05em; text-transform: uppercase; color: rgba(255,255,255,0.55); }
+        @media (max-width: 860px) { .article-banner { height: 210px; }
+            figure.article-figure .fig-img { height: 200px; } }
+</style>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KMLFR3CJ0Q"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-KMLFR3CJ0Q');</script>
+</head>
+<body>
+    <div class="bg-pattern"></div>
+
+
+    <header class="header">
+        <div class="logo"><a href="/"><img src="/shared/logo-white.png" alt="G.A. Rittenhouse"></a></div>
+        <div class="header-cta">
+            <a href="tel:+13466800202" class="header-phone">346.680.0202</a>
+            <a href="/valuation/" class="header-btn">Get Quote</a>
+        </div>
+        <button class="mobile-menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+
+    <div class="article-banner" style="background-image:url('/shared/img/gh-bigmachine-1600.webp?v=1')"></div>
+<section class="article-hero">
+        <span class="article-eyebrow">Regulatory Guide</span>
+        <h1 class="article-title">ITAR Compliance in<br><span class="highlight">Demilitarization</span><br>A Defense Contractor's Guide</h1>
+        <p class="article-lede">If your company makes, imports, brokers, or holds anything on the U.S. Munitions List, ITAR shapes how you dispose of it. Get chain-of-custody wrong and you're looking at civil penalties, criminal exposure, or worst case — export-license suspension. Here's how ITAR-compliant demilitarization actually works and what auditors check for.</p>
+        <div class="article-meta">
+            <span><strong>Published:</strong> July 6, 2026</span>
+            <span><strong>Reading time:</strong> 8 min</span>
+            <span><strong>Category:</strong> Demilitarization</span>
+        </div>
+    </section>
+
+    <article class="article-body">
+
+        <p style="font-size:0.9rem;color:rgba(255,255,255,0.55);font-style:italic;margin-bottom:2rem;">
+        Written for informational purposes only. Nothing here is legal advice. ITAR is a federal regulatory framework; consult your compliance officer and the U.S. Department of State's <a href="https://www.pmddtc.state.gov/" rel="noopener nofollow" target="_blank">Directorate of Defense Trade Controls (DDTC)</a> for authoritative guidance on your specific situation.
+        </p>
+
+        <h2>What Is ITAR?</h2>
+        <p>The <strong>International Traffic in Arms Regulations (ITAR)</strong> are a set of U.S. federal regulations, codified at 22 CFR Parts 120–130, that govern the manufacture, export, temporary import, and brokering of "defense articles" and "defense services" enumerated on the U.S. Munitions List (USML). ITAR is administered by the State Department's Directorate of Defense Trade Controls (DDTC).</p>
+        <p>ITAR is often confused with export-control regulations administered by Commerce (the EAR — Export Administration Regulations) or with Treasury sanctions programs (OFAC). They're related but distinct. Different articles fall under different jurisdictions, and jurisdiction is the first thing a compliance officer needs to nail down when disposition is on the table.</p>
+
+        <h2>Where ITAR and Demilitarization Overlap</h2>
+        <p>ITAR touches demilitarization at three specific points:</p>
+        <ol>
+            <li><strong>Custody transfer.</strong> When ITAR-controlled articles leave the manufacturer's or holder's custody — even for destruction — the transfer itself is a regulated event.</li>
+            <li><strong>Method of destruction.</strong> Some ITAR articles have specific demilitarization requirements that dictate <em>how</em> destruction must occur (rendered permanently unusable, not just crushed; specific witness or documentation requirements; specific final disposition of resulting materials).</li>
+            <li><strong>Post-destruction documentation.</strong> The paper trail is often the entire audit surface. Physical destruction can be perfect and the audit can still fail if the paperwork isn't right.</li>
+        </ol>
+        <p>Any vendor claiming to handle ITAR-controlled demilitarization needs to demonstrate competence at all three points — not just the first.</p>
+
+        <h2>Chain of Custody: The Non-Negotiable Baseline</h2>
+        <p><strong>Chain of custody</strong> is the auditable record of who had physical control of each article at each point in time, from manufacturer's floor to final disposition. For ITAR-controlled inventory, chain of custody needs to be:</p>
+        <ul>
+            <li><strong>Contemporaneous.</strong> Recorded at the time of each transfer, not reconstructed after the fact.</li>
+            <li><strong>Attributable.</strong> Every transfer signed by a named individual, with printed name, title, and date. Anonymous signatures fail audits.</li>
+            <li><strong>Unbroken.</strong> Every gap in the record is a compliance vulnerability. An unexplained hour, a missing signature at a shift change, an unrecorded intra-facility move — any of these can become the finding.</li>
+            <li><strong>Retained.</strong> Retention periods vary by article category. Some records retention obligations run for 5 years post-disposition; some run longer under contract-specific requirements.</li>
+        </ul>
+        <p>Our operating standard is: if you can't produce a signature-and-timestamp record for every hand-off, from the moment the article left the manufacturer to the moment the demilitarized residue reached its final disposition, the paper trail isn't complete.</p>
+
+        <h2>The Documentation Auditors Actually Check</h2>
+        <p>ITAR audits vary by regulator and by contract, but there's a common core of documentation that gets pulled every time:</p>
+        <ul>
+            <li><strong>Bills of lading and transport manifests</strong> for every intra-facility move and every off-site transport. Names, dates, signatures, article descriptions matching the ITAR classification.</li>
+            <li><strong>Destruction certificates</strong> issued at the point of final demilitarization, describing exactly what was destroyed, when, by what method, witnessed by whom.</li>
+            <li><strong>Photographs or video</strong> of the destruction process, timestamped and geotagged where possible.</li>
+            <li><strong>Chain-of-custody logs</strong> covering every hand-off between and within organizations.</li>
+            <li><strong>Contractor licenses</strong> demonstrating the demilitarization vendor was legally authorized to handle the specific article class (ATF licensing for explosive articles, State/DDTC registration for brokered transfers, etc.).</li>
+            <li><strong>Final disposition records</strong> for any residual materials — where scrap metal went, how propellant residuals were handled, what happened to demilitarized casings.</li>
+            <li><strong>Insurance certificates</strong> covering the transport and destruction phases.</li>
+        </ul>
+
+        <figure class="article-figure"><div class="fig-img" style="background-image:url('/shared/img/gh-teardown-1600.webp?v=1')"></div><figcaption>Controlled articles are reduced under documented process, not simply scrapped</figcaption></figure>
+<h2>The 4 Most Common ITAR Compliance Failures in Demilitarization</h2>
+        <ol>
+            <li><strong>Under-classification.</strong> Assuming an article isn't ITAR-controlled because a similar civilian article isn't. Jurisdiction determinations are article-specific, not category-specific. Getting this wrong upstream contaminates every downstream compliance decision.</li>
+            <li><strong>Incomplete chain of custody at shift changes and intra-facility moves.</strong> The gaps that fail audits are almost never on the obvious transfers (out-the-door shipments). They're on the invisible transfers — the hand-off between second shift and third shift, the move from receiving to secured storage, the intra-warehouse relocation.</li>
+            <li><strong>Vendor licensing gaps.</strong> The demilitarization contractor's license needs to cover the specific article class being processed. A general scrap yard license doesn't authorize ATF-regulated destruction. A Type-10 explosives license doesn't necessarily authorize handling of a specific export-controlled article. Vendor licensing is the first thing a serious auditor pulls.</li>
+            <li><strong>Destruction method mismatch.</strong> "Demilitarized" is a legal standard, not a colloquial one. Some articles need specific destruction methods to meet the standard (rendered permanently unusable for their military purpose). Bulk crushing without the required verification can leave articles technically <em>not</em> demilitarized, even after physical destruction.</li>
+        </ol>
+
+        <h2>Choosing a Demilitarization Contractor for ITAR-Controlled Work</h2>
+        <p>What a vendor actually needs scales with the article class. Verify, at minimum:</p>
+        <ul>
+            <li>A federal explosives license where the articles are explosive materials (see <a href="https://www.atf.gov/explosives/apply-license" rel="noopener nofollow" target="_blank">ATF's explosives licensing overview</a>). Not every demilitarization job triggers it — small arms ammunition and its components sit outside ATF’s List of Explosive Materials — so confirm the classification for your specific articles rather than assuming.</li>
+            <li>DDTC registration if brokering activities are involved.</li>
+            <li>Documented compliance procedures — not just a policy, but a demonstrable operational workflow with audit trails.</li>
+            <li>Insurance appropriate to the article class and volume being processed.</li>
+            <li>References from other defense contractors who've completed audit cycles after using the vendor. This is the single strongest signal.</li>
+            <li>Willingness to name specific individuals as compliance points-of-contact and to be responsive to audit inquiries after project completion.</li>
+        </ul>
+
+        <div class="cta-card">
+            <h3>Have an ITAR-controlled disposition project?</h3>
+            <p>Send the outline — article classification, volume, timeline, existing paperwork. We'll assess whether we're the right vendor for the specific work and come back within five business days.</p>
+            <a href="/valuation/" class="cta-btn">Request a Scoped Proposal →</a>
+        </div>
+
+        <h2>The Cost of Getting ITAR Compliance Wrong</h2>
+        <p>Civil penalties for ITAR violations can reach hundreds of thousands of dollars per violation. Criminal penalties for willful violations can include multi-year federal prison sentences and multi-million dollar fines. Export-license suspensions can shut down a defense contractor's ability to do business with the federal government or with foreign allies. Consent agreements — the DDTC's usual settlement tool — commonly include multi-year monitoring, expensive third-party compliance oversight, and public disclosure obligations that damage brand and customer trust for years.</p>
+        <p>The cost of doing ITAR-compliant demilitarization the right way is not small. The cost of doing it the wrong way is much bigger.</p>
+
+        <h2>What Good ITAR Demilitarization Looks Like Operationally</h2>
+        <p>An ITAR-compliant demilitarization project has a predictable rhythm:</p>
+        <ol>
+            <li><strong>Kickoff.</strong> Article classification confirmed. Scope, volume, timeline agreed. Insurance certificates exchanged. Vendor and contractor NDAs in place.</li>
+            <li><strong>Transport plan.</strong> Route, carrier, insurance, chain-of-custody protocol documented and signed off by both compliance officers.</li>
+            <li><strong>Receipt.</strong> Physical receipt at the demilitarization facility. Chain-of-custody log continues. Articles logged into secured storage with per-article visibility.</li>
+            <li><strong>Destruction.</strong> Per the destruction plan agreed upfront. Photographed, witnessed, timestamped. Method documented on the destruction certificate.</li>
+            <li><strong>Residual disposition.</strong> Any recovered metals or materials moved to final commodity disposition. Paperwork trails on the residuals too.</li>
+            <li><strong>Documentation package.</strong> Delivered to the client at project close. Everything the client needs for future audits.</li>
+            <li><strong>Retention.</strong> Our copies retained per statutory and contractual requirements. Ready to be produced if the auditor comes calling in year three or year five.</li>
+        </ol>
+        <p>Every step above is a place where a shortcut can save money in the short term and cost the client a compliance finding in the long term. We don't take those shortcuts.</p>
+
+        <div class="faq-section">
+            <h3>FAQ: ITAR Compliance in Demilitarization</h3>
+            <div class="faq-item">
+                <h4>Does ITAR apply to demilitarization of dual-use items?</h4>
+                <p>Depends on jurisdiction determination. Dual-use items typically fall under Commerce's Export Administration Regulations (EAR), not ITAR. But specific articles can be subject to either regime depending on classification. Get the classification determination from DDTC or from a competent export-controls attorney before assuming.</p>
+            </div>
+            <div class="faq-item">
+                <h4>Can ITAR-controlled equipment be exported for destruction?</h4>
+                <p>Only under a valid export license. Sending controlled articles offshore for destruction without prior authorization is one of the fastest ways to trigger a DDTC enforcement action.</p>
+            </div>
+            <div class="faq-item">
+                <h4>How long should ITAR demilitarization records be retained?</h4>
+                <p>ITAR generally requires a 5-year retention period for many records categories, and DFARS and specific contract clauses can extend that. Some articles have longer statutory retention requirements. When in doubt, retain longer, not shorter.</p>
+            </div>
+            <div class="faq-item">
+                <h4>What's the difference between "demilitarization" and "destruction"?</h4>
+                <p>Destruction is a physical act. Demilitarization is a legal standard — the article is rendered permanently unusable for its military purpose. Every demilitarization involves destruction, but not every destruction produces a demilitarized article. The distinction matters for compliance documentation.</p>
+            </div>
+            <div class="faq-item">
+                <h4>Does the vendor's own licensing satisfy the client's ITAR obligations?</h4>
+                <p>No. The client (the ITAR-registered party) remains responsible for compliance. Using a licensed vendor is necessary but not sufficient. The client's own recordkeeping, documentation retention, and audit-response obligations continue.</p>
+            </div>
+            <div class="faq-item">
+                <h4>Do we need to notify DDTC before demilitarizing ITAR-controlled inventory?</h4>
+                <p>Not usually for domestic destruction of previously-manufactured articles. But specific articles, specific quantities, and specific end-use scenarios can trigger notification obligations. Consult your compliance officer or DDTC.</p>
+            </div>
+        </div>
+
+        <h2>Get a Scoped Proposal on Your Project</h2>
+        <p>ITAR-controlled disposition work happens quietly, for good reasons. If you're carrying inventory that needs to be handled properly — QC rejects, end-of-lifecycle articles, decommissioned equipment, contract-completion residuals — the earlier we're brought in, the cleaner the paperwork and the cheaper the project.</p>
+        <p>Send us the outline — article class (as much as you can share pre-NDA), rough volume, timeline, existing documentation — and we'll come back within five business days. If we're not the right vendor for the specific work, we'll tell you and, where we can, refer you to someone who is.</p>
+    
+    </article>
+
+    <nav class="nav" id="site-nav"><a href="/plant-decommissioning/">Decommissioning</a><a href="/asset-recovery/">Asset Recovery</a><a href="/demilitarization/">Demilitarization</a><a href="/industries/">Industries</a><a href="/recoverable/">Platform</a><a href="/insights/">Insights</a><a href="https://gar-usa.com/contact/">Contact</a></nav>
+
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>G.A. RITTENHOUSE</h3>
+                <p>Houston secondary smelters. We buy retired equipment and scrap, resell what has a second life, and melt the rest into new metal.</p>
+            </div>
+            <div class="footer-col"><h4>Services</h4><ul><li><a href="https://gar-usa.com/smelting/">Smelting</a></li><li><a href="https://gar-usa.com/metals/">Metals We Buy</a></li><li><a href="https://gar-usa.com/metals/high-temperature-alloys/">High-Temperature Alloys</a></li><li><a href="https://gar-usa.com/recycling/">Recycling</a></li><li><a href="https://gar-usa.com/heavy-transportation/">Transportation</a></li><li><a href="https://gar-usa.com/sell-transformers/">Sell Us a Transformer</a></li></ul></div>
+            <div class="footer-col"><h4>Recovery Division</h4><ul><li><a href="https://garittenhouse.com/plant-decommissioning/">Plant Decommissioning</a></li><li><a href="https://garittenhouse.com/asset-recovery/">Asset Recovery</a></li><li><a href="https://garittenhouse.com/demilitarization/">Demilitarization</a></li><li><a href="https://garittenhouse.com/consulting/">Consulting</a></li></ul></div>
+            <div class="footer-col"><h4>Company</h4><ul>
+                <li><a href="/insights/">Insights</a></li>
+                <li><a href="/valuation/">Request Valuation</a></li>
+                <li><a href="tel:+13466800202">346.680.0202</a></li>
+            </ul></div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025-2026 G.A. Rittenhouse, LLC. All rights reserved.</p>
+            <div><a href="/" style="color:inherit;text-decoration:none;">garittenhouse.com</a></div>
+        </div>
+    </footer>
+
+    <script src="/shared/menu.js?v=1" defer></script>
+</body>
+</html>

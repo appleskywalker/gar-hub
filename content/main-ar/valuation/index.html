@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request a Valuation | G.A. Rittenhouse</title>
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="apple-touch-icon" href="/favicon.png">
+    <meta name="description" content="Request a confidential valuation for industrial asset recovery, demilitarization, plant decommissioning, or capital equipment disposition. Scoped proposal within five business days.">
+    <link rel="canonical" href="https://garittenhouse.com/valuation/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="G.A. Rittenhouse">
+    <meta property="og:url" content="https://garittenhouse.com/valuation/">
+    <meta property="og:title" content="Request a Valuation | G.A. Rittenhouse">
+    <meta property="og:description" content="Confidential valuation for industrial asset recovery, demilitarization, and plant decommissioning. Scoped proposal within five business days.">
+    <meta property="og:image" content="https://gar-usa.com/shared/logo-orange.png">
+    <meta property="og:image:alt" content="G.A. Rittenhouse — Industrial Services">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Request a Valuation | G.A. Rittenhouse">
+    <meta name="twitter:description" content="Confidential valuation for industrial asset recovery and demilitarization services.">
+    <meta name="twitter:image" content="https://gar-usa.com/shared/logo-orange.png">
+    <meta name="robots" content="index, follow">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"ContactPage","name":"Request a Valuation","url":"https://garittenhouse.com/valuation/","description":"Confidential valuation request form for industrial asset recovery and demilitarization services.","publisher":{"@id":"https://gar-usa.com#organization"}}</script>
+    <link rel="preload" as="font" type="font/woff2" href="/shared/fonts/bebas-neue-400-latin.woff2" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/shared/fonts/barlow-400-latin.woff2" crossorigin>
+    <link rel="stylesheet" href="/shared/fonts/fonts.css?v=2">
+
+    <style>
+        :root {
+            --gar-orange: #E86A17;
+            --gar-orange-light: #F58220;
+            --gar-orange-dark: #C45A12;
+            --gar-black: #0A0A0A;
+            --gar-charcoal: #1A1A1A;
+            --gar-gray: #2D2D2D;
+            --gar-light-gray: #E5E5E5;
+            --gar-white: #FFFFFF;
+            --font-display: 'Bebas Neue', sans-serif;
+            --font-body: 'Barlow', sans-serif;
+            --font-condensed: 'Barlow Condensed', sans-serif;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: var(--font-body);
+            background: var(--gar-black);
+            color: var(--gar-white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        .bg-pattern {
+            position: fixed; inset: 0;
+            background-image:
+                linear-gradient(rgba(232,106,23,0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(232,106,23,0.03) 1px, transparent 1px);
+            background-size: 60px 60px;
+            pointer-events: none; z-index: 0;
+        }
+
+        .header {
+            position: sticky; top: 0; z-index: 100;
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 1.25rem 3rem;
+            background: rgba(10,10,10,0.95); backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(232,106,23,0.15);
+        }
+        .header .logo img { height: 44px; }
+        .header-cta { display: flex; align-items: center; gap: 1.5rem; }
+        .header-phone {
+            color: var(--gar-white); text-decoration: none;
+            font-family: var(--font-condensed); font-weight: 600; letter-spacing: 0.05em;
+        }
+        .header-btn {
+            background: var(--gar-orange); color: var(--gar-white);
+            text-decoration: none; padding: 0.7rem 1.4rem;
+            font-family: var(--font-condensed); font-weight: 700;
+            letter-spacing: 0.08em; text-transform: uppercase;
+            transition: background 0.2s;
+        }
+        .header-btn:hover { background: var(--gar-orange-dark); }
+
+        /* Layout */
+        .form-page {
+            position: relative; z-index: 1;
+            max-width: 1200px; margin: 0 auto;
+            padding: 5rem 3rem 6rem;
+            display: grid;
+            grid-template-columns: 1fr 1.4fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        /* Left side — hero + reassurance */
+        .form-intro .eyebrow {
+            display: inline-block;
+            font-family: var(--font-condensed);
+            font-size: 0.85rem; font-weight: 700;
+            letter-spacing: 0.15em; text-transform: uppercase;
+            color: var(--gar-orange);
+            margin-bottom: 1.25rem;
+        }
+        .form-intro h1 {
+            font-family: var(--font-display);
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            line-height: 1;
+            letter-spacing: 0.01em;
+            margin-bottom: 1.5rem;
+        }
+        .form-intro h1 .highlight { color: var(--gar-orange); }
+        .form-intro p {
+            font-size: 1.05rem;
+            color: rgba(255,255,255,0.75);
+            margin-bottom: 1.25rem;
+        }
+        .form-intro .value-list {
+            list-style: none; padding: 0;
+            margin: 2rem 0 0;
+        }
+        .form-intro .value-list li {
+            font-size: 1rem;
+            color: rgba(255,255,255,0.85);
+            padding-left: 2rem;
+            position: relative;
+            margin-bottom: 1rem;
+        }
+        .form-intro .value-list li::before {
+            content: "→";
+            position: absolute;
+            left: 0; top: 0;
+            color: var(--gar-orange);
+            font-weight: 700;
+        }
+        .form-intro .contact-block {
+            margin-top: 2.5rem;
+            padding: 1.5rem;
+            background: var(--gar-charcoal);
+            border-left: 3px solid var(--gar-orange);
+        }
+        .form-intro .contact-block p {
+            font-family: var(--font-condensed);
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.6);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 0.5rem;
+        }
+        .form-intro .contact-block .phone {
+            font-family: var(--font-display);
+            font-size: 1.75rem;
+            color: var(--gar-white);
+            text-decoration: none;
+            letter-spacing: 0.02em;
+        }
+
+        /* Right side — form */
+        .form-card {
+            background: var(--gar-charcoal);
+            padding: 2.5rem;
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+        .form-card h2 {
+            font-family: var(--font-display);
+            font-size: 1.75rem;
+            letter-spacing: 0.02em;
+            margin-bottom: 0.5rem;
+        }
+        .form-card > .form-sub {
+            color: rgba(255,255,255,0.6);
+            font-size: 0.95rem;
+            margin-bottom: 2rem;
+        }
+        .field-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-bottom: 1.25rem;
+        }
+        .field {
+            display: flex; flex-direction: column;
+            margin-bottom: 1.25rem;
+        }
+        .field-row .field { margin-bottom: 0; }
+        .field label {
+            font-family: var(--font-condensed);
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: rgba(255,255,255,0.7);
+            margin-bottom: 0.4rem;
+        }
+        .field label .required { color: var(--gar-orange); }
+        .field input,
+        .field select,
+        .field textarea {
+            background: var(--gar-black);
+            border: 1px solid rgba(255,255,255,0.15);
+            color: var(--gar-white);
+            padding: 0.75rem 0.9rem;
+            font-family: var(--font-body);
+            font-size: 1rem;
+            transition: border-color 0.15s;
+            border-radius: 0;
+        }
+        .field input:focus,
+        .field select:focus,
+        .field textarea:focus {
+            outline: none;
+            border-color: var(--gar-orange);
+        }
+        .field textarea {
+            min-height: 140px;
+            resize: vertical;
+        }
+        .field select {
+            appearance: none;
+            background-image: linear-gradient(45deg, transparent 50%, var(--gar-orange) 50%),
+                              linear-gradient(135deg, var(--gar-orange) 50%, transparent 50%);
+            background-position: calc(100% - 20px) 55%, calc(100% - 14px) 55%;
+            background-size: 6px 6px;
+            background-repeat: no-repeat;
+            padding-right: 2.5rem;
+        }
+        .submit-btn {
+            width: 100%;
+            background: var(--gar-orange); color: var(--gar-white);
+            border: none;
+            padding: 1rem;
+            font-family: var(--font-condensed); font-weight: 700;
+            letter-spacing: 0.1em; text-transform: uppercase;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.15s;
+            margin-top: 0.5rem;
+        }
+        .submit-btn:hover { background: var(--gar-orange-dark); }
+        .submit-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+        .form-note {
+            margin-top: 1.25rem;
+            font-size: 0.85rem;
+            color: rgba(255,255,255,0.5);
+            text-align: center;
+        }
+        .form-status {
+            margin-top: 1.5rem;
+            padding: 1rem;
+            font-size: 0.95rem;
+            border-left: 3px solid transparent;
+            display: none;
+        }
+        .form-status.success {
+            display: block;
+            background: rgba(46,204,113,0.1);
+            border-left-color: #2ecc71;
+            color: #a8e6c3;
+        }
+        .form-status.error {
+            display: block;
+            background: rgba(231,76,60,0.1);
+            border-left-color: #e74c3c;
+            color: #f5b3ac;
+        }
+
+        /* Success takeover — after submit */
+        .form-card.submitted .form-inner { display: none; }
+        .form-card.submitted .success-block {
+            display: block;
+            text-align: center;
+            padding: 2rem 1rem 1rem;
+        }
+        .success-block { display: none; }
+        .success-block h3 {
+            font-family: var(--font-display);
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        .success-block .reference {
+            font-family: var(--font-condensed);
+            font-size: 0.95rem;
+            color: rgba(255,255,255,0.6);
+            margin: 1.5rem 0;
+        }
+        .success-block .reference code {
+            color: var(--gar-orange);
+            font-family: monospace;
+            font-size: 1rem;
+        }
+
+        /* Footer */
+        .footer {
+            position: relative; z-index: 1;
+            background: var(--gar-charcoal);
+            padding: 3rem;
+            border-top: 1px solid rgba(232,106,23,0.15);
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 3rem;
+            max-width: 1400px; margin: 0 auto;
+        }
+        .footer-brand h3 {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            margin-bottom: 0.75rem;
+            letter-spacing: 0.03em;
+        }
+        .footer-brand p {
+            color: rgba(255,255,255,0.6);
+            font-size: 0.95rem; max-width: 320px;
+        }
+        .footer-col h4 {
+            font-family: var(--font-condensed);
+            font-size: 0.85rem;
+            text-transform: uppercase; letter-spacing: 0.1em;
+            color: var(--gar-orange);
+            margin-bottom: 1rem;
+        }
+        .footer-col ul { list-style: none; padding: 0; }
+        .footer-col ul li { margin-bottom: 0.6rem; }
+        .footer-col ul li a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none; font-size: 0.95rem;
+        }
+        .footer-col ul li a:hover { color: var(--gar-white); }
+        .footer-bottom {
+            max-width: 1400px; margin: 2.5rem auto 0;
+            padding-top: 1.75rem;
+            border-top: 1px solid rgba(255,255,255,0.08);
+            display: flex; justify-content: space-between;
+            font-size: 0.85rem; color: rgba(255,255,255,0.5);
+        }
+
+        @media (max-width: 900px) {
+            .form-page { grid-template-columns: 1fr; gap: 3rem; padding: 3rem 1.5rem 4rem; }
+            .field-row { grid-template-columns: 1fr; gap: 0; }
+            .field-row .field { margin-bottom: 1.25rem; }
+            .header { padding: 1rem 1.5rem; }
+            .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+            .footer-bottom { flex-direction: column; gap: 0.75rem; text-align: center; }
+        }
+    
+        /* Banner + in-body figure. These pages carry their own stylesheet and
+           do not link /shared/styles.css, so the rules have to live here. */
+        .article-banner { position: relative; z-index: 1; height: 330px;
+            background-size: cover; background-position: center; margin-bottom: -1rem; }
+        .article-banner::after { content: ''; position: absolute; inset: 0;
+            background: linear-gradient(180deg, rgba(10,10,10,0.55) 0%, rgba(10,10,10,0.35) 45%, rgba(10,10,10,0.92) 100%); }
+        figure.article-figure { margin: 2.5rem 0; }
+        figure.article-figure .fig-img { height: 300px; background-size: cover;
+            background-position: center; border: 1px solid rgba(255,255,255,0.1); }
+        figure.article-figure figcaption { margin-top: 0.7rem; font-family: var(--font-condensed);
+            font-size: 0.9rem; letter-spacing: 0.05em; text-transform: uppercase; color: rgba(255,255,255,0.55); }
+        @media (max-width: 860px) { .article-banner { height: 210px; }
+            figure.article-figure .fig-img { height: 200px; } }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KMLFR3CJ0Q"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-KMLFR3CJ0Q');</script>
+</head>
+<body>
+    <div class="bg-pattern"></div>
+
+    <header class="header">
+        <div class="logo">
+            <a href="/"><img src="/shared/logo-white.png" alt="G.A. Rittenhouse"></a>
+        </div>
+        <nav class="nav" id="site-nav"><a href="/plant-decommissioning/">Decommissioning</a><a href="/asset-recovery/">Asset Recovery</a><a href="/demilitarization/">Demilitarization</a><a href="/industries/">Industries</a><a href="/recoverable/">Platform</a><a href="/insights/">Insights</a><a href="https://gar-usa.com/contact/">Contact</a></nav>
+        <div class="header-cta">
+            <a href="tel:+13466800202" class="header-phone">346.680.0202</a>
+            <a href="/valuation/" class="header-btn">Get Quote</a>
+        </div>
+        <button class="mobile-menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <div class="article-banner" style="background-image:url('/shared/img/gh-vessels-1600.webp?v=1')"></div>
+<section class="form-page">
+        <div class="form-intro">
+            <span class="eyebrow">Confidential Valuation Request</span>
+            <h1>Request a<br><span class="highlight">Valuation</span></h1>
+            <p>
+                Tell us what you have. Quantities, storage condition, timeline pressure, industry. If it's industrial and it can be recovered, demilitarized, or dispositioned, it's in our wheelhouse.
+            </p>
+            <p>
+                A scoped proposal comes back within five business days.
+            </p>
+            <ul class="value-list">
+                <li>Every inbound discussion is confidential.</li>
+                <li>No obligation, no persistent follow-up.</li>
+                <li>NDAs available on request before quantities or specs are discussed.</li>
+                <li>Specialized in-house process for handling manufacturing-defect and end-of-lifecycle munitions.</li>
+            </ul>
+
+            <div class="contact-block">
+                <p>Prefer to talk it through?</p>
+                <a class="phone" href="tel:+13466800202">346.680.0202</a>
+            </div>
+        </div>
+
+        <div class="form-card" id="formCard">
+            <div class="form-inner">
+                <h2>PROJECT DETAILS</h2>
+                <p class="form-sub">Fields marked with an orange asterisk are required.</p>
+
+                <form id="valuationForm" novalidate>
+                    <div class="field-row">
+                        <div class="field">
+                            <label for="companyName">Company <span class="required">*</span></label>
+                            <input type="text" id="companyName" name="companyName" required maxlength="200">
+                        </div>
+                        <div class="field">
+                            <label for="contactName">Your name <span class="required">*</span></label>
+                            <input type="text" id="contactName" name="contactName" required maxlength="200">
+                        </div>
+                    </div>
+
+                    <div class="field-row">
+                        <div class="field">
+                            <label for="contactEmail">Email <span class="required">*</span></label>
+                            <input type="email" id="contactEmail" name="contactEmail" required maxlength="200">
+                        </div>
+                        <div class="field">
+                            <label for="contactPhone">Phone</label>
+                            <input type="tel" id="contactPhone" name="contactPhone" maxlength="40">
+                        </div>
+                    </div>
+
+                    <div class="field-row">
+                        <div class="field">
+                            <label for="industry">Industry <span class="required">*</span></label>
+                            <select id="industry" name="industry" required>
+                                <option value="">Select…</option>
+                                <option value="Manufacturing">Manufacturing</option>
+                                <option value="Ammunition">Ammunition</option>
+                                <option value="Aerospace">Aerospace</option>
+                                <option value="Oil &amp; Gas">Oil &amp; Gas</option>
+                                <option value="Defense">Defense</option>
+                                <option value="Chemical">Chemical</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="timeline">Timeline</label>
+                            <select id="timeline" name="timeline">
+                                <option value="">Select…</option>
+                                <option value="Immediate">Immediate</option>
+                                <option value="Within 30 days">Within 30 days</option>
+                                <option value="Within 90 days">Within 90 days</option>
+                                <option value="Exploring">Exploring</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="location">Site location</label>
+                        <input type="text" id="location" name="location" maxlength="200" placeholder="City, state — or leave blank">
+                    </div>
+
+                    <div class="field">
+                        <label for="description">What are you looking to dispose of, recover, or evaluate? <span class="required">*</span></label>
+                        <textarea id="description" name="description" required maxlength="5000" placeholder="Rough quantities, storage condition, any regulatory notes (ATF licensing, hazardous materials, ITAR-controlled), and timeline pressure. The more specific, the sharper our proposal."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn" id="submitBtn">Send Valuation Request</button>
+                    <p class="form-note">We'll respond within 5 business days. All submissions are confidential.</p>
+                    <div class="form-status" id="formStatus"></div>
+                </form>
+            </div>
+
+            <div class="success-block">
+                <h3>Thank you.</h3>
+                <p>Your valuation request is in our queue. We'll be back within five business days with either a scoped proposal or specific follow-up questions.</p>
+                <div class="reference">Reference: <code id="referenceId">—</code></div>
+                <p style="font-size:0.9rem;color:rgba(255,255,255,0.6);">Please keep this reference for any follow-up correspondence.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>G.A. RITTENHOUSE</h3>
+                <p>Houston secondary smelters. We buy retired equipment and scrap, resell what has a second life, and melt the rest into new metal.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul><li><a href="https://gar-usa.com/smelting/">Smelting</a></li><li><a href="https://gar-usa.com/metals/">Metals We Buy</a></li><li><a href="https://gar-usa.com/metals/high-temperature-alloys/">High-Temperature Alloys</a></li><li><a href="https://gar-usa.com/recycling/">Recycling</a></li><li><a href="https://gar-usa.com/heavy-transportation/">Transportation</a></li><li><a href="https://gar-usa.com/sell-transformers/">Sell Us a Transformer</a></li></ul>
+            </div>
+            <div class="footer-col"><h4>Recovery Division</h4><ul><li><a href="https://garittenhouse.com/plant-decommissioning/">Plant Decommissioning</a></li><li><a href="https://garittenhouse.com/asset-recovery/">Asset Recovery</a></li><li><a href="https://garittenhouse.com/demilitarization/">Demilitarization</a></li><li><a href="https://garittenhouse.com/consulting/">Consulting</a></li></ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="/insights/">Insights</a></li>
+                    <li><a href="/valuation/">Request Valuation</a></li>
+                    <li><a href="tel:+13466800202">346.680.0202</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025-2026 G.A. Rittenhouse, LLC. All rights reserved.</p>
+            <div>
+                <a href="/" style="color:inherit;text-decoration:none;">garittenhouse.com</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function () {
+            var form   = document.getElementById('valuationForm');
+            var card   = document.getElementById('formCard');
+            var btn    = document.getElementById('submitBtn');
+            var status = document.getElementById('formStatus');
+            var refEl  = document.getElementById('referenceId');
+
+            function showError(msg) {
+                status.className = 'form-status error';
+                status.textContent = msg;
+            }
+
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                status.className = 'form-status'; status.textContent = '';
+                btn.disabled = true; btn.textContent = 'Sending…';
+
+                var data = {};
+                new FormData(form).forEach(function (v, k) { data[k] = String(v); });
+
+                fetch('/api/valuation-request', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data),
+                })
+                .then(function (r) { return r.json().then(function (b) { return { status: r.status, body: b }; }); })
+                .then(function (res) {
+                    if (res.status >= 200 && res.status < 300 && res.body && res.body.ok) {
+                        refEl.textContent = res.body.referenceId || '—';
+                        card.classList.add('submitted');
+                        // Scroll to top of card so success is visible on mobile.
+                        card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    } else {
+                        var errs = (res.body && (res.body.errors || res.body.error)) || 'Something went wrong.';
+                        showError(Array.isArray(errs) ? errs.join(' · ') : String(errs));
+                        btn.disabled = false; btn.textContent = 'Send Valuation Request';
+                    }
+                })
+                .catch(function (err) {
+                    showError('Network error. Please try again, or call 346.680.0202.');
+                    btn.disabled = false; btn.textContent = 'Send Valuation Request';
+                });
+            });
+        })();
+    </script>
+    <script src="/shared/menu.js?v=1" defer></script>
+</body>
+</html>
