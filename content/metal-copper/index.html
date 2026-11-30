@@ -50,7 +50,7 @@
   <div class="hero-content">
     <div class="hero-breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/metals/">Metals</a> &rsaquo; COPPER</div>
     <h1 class="hero-title">{{hero_headline}}</h1>
-    <p class="hero-subtitle">Windings, bus bar, cable. Our highest-volume non-ferrous stream.</p>
+    <p class="hero-subtitle">{{hero_lead_html}}</p>
     <div class="hero-cta">
       <a href="/contact/" class="btn-primary">Get a Purchase Offer</a>
       <a href="#forms" class="btn-secondary">Forms We Buy</a>
@@ -63,7 +63,7 @@
     <div class="section-header">
       <div class="section-label">Forms We Buy</div>
       <h2 class="section-title">{{section_1_title}}</h2>
-      <p class="section-lede">Copper is the metal we see most, because it is what comes out of the substations, motors and switchgear our recovery division clears. That volume is why we can usually price it the same day rather than going looking for a buyer.</p>
+      <p class="section-lede">{{section_1_lead_html}}</p>
     </div>
     <div class="forms-grid"><div class="form-card"><svg viewBox="0 0 64 46" role="img" aria-hidden="true" style="color:var(--metal)"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="20" cy="23" rx="7" ry="14"/><ellipse cx="32" cy="23" rx="7" ry="14"/><ellipse cx="44" cy="23" rx="7" ry="14"/><path d="M20 9h24M20 37h24"/></g></svg><h4>Transformer windings</h4><p>Copper wound off distribution and power transformers. Often still in the tank when we find it &mdash; that is a removal question, not a reason to pass.</p></div><div class="form-card"><svg viewBox="0 0 64 46" role="img" aria-hidden="true" style="color:var(--metal)"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 26l10-6 38 0-10 6z"/><path d="M8 26v6l38 0v-6"/><path d="M46 20v6"/></g></svg><h4>Bus bar</h4><p>Switchgear and panel bus. Usually the cleanest copper on any site and the quickest for us to grade.</p></div><div class="form-card"><svg viewBox="0 0 64 46" role="img" aria-hidden="true" style="color:var(--metal)"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 16c8 0 8 14 16 14s8-14 16-14 8 14 16 14"/><path d="M8 26c8 0 8 14 16 14"/><circle cx="52" cy="17" r="4"/></g></svg><h4>Cable and wire</h4><p>Insulated and bare, from fine gauge up to feeder. Insulated cable is priced on recoverable content, so gauge and jacket both matter.</p></div><div class="form-card"><svg viewBox="0 0 64 46" role="img" aria-hidden="true" style="color:var(--metal)"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="20" cy="23" rx="7" ry="14"/><ellipse cx="32" cy="23" rx="7" ry="14"/><ellipse cx="44" cy="23" rx="7" ry="14"/><path d="M20 9h24M20 37h24"/></g></svg><h4>Motor cores and armatures</h4><p>Stators, rotors and armatures. We take them whole; you do not need to strip them first.</p></div><div class="form-card"><svg viewBox="0 0 64 46" role="img" aria-hidden="true" style="color:var(--metal)"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="14" cy="23" rx="5" ry="11"/><path d="M14 12h36M14 34h36"/><ellipse cx="50" cy="23" rx="5" ry="11"/><ellipse cx="50" cy="23" rx="2" ry="5"/></g></svg><h4>Tube and pipe</h4><p>Process tube, refrigeration line and plumbing runs off a decommissioning.</p></div><div class="form-card"><svg viewBox="0 0 64 46" role="img" aria-hidden="true" style="color:var(--metal)"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 32c4-10 12-10 14-2s10 8 12-2"/><path d="M20 14c6 2 4 10-2 9s-6-8 2-9z"/><path d="M40 12c8 0 10 8 4 11s-10-4-4-11z"/><path d="M44 32c4-8 10-6 10 0"/></g></svg><h4>Turnings and borings</h4><p>Machining swarf. Keep it dry and keep it off the floor &mdash; contamination is what costs you here.</p></div></div>
   </div>
@@ -74,7 +74,7 @@
     <div class="section-header">
       <div class="section-label">Grading</div>
       <h2 class="section-title">{{section_2_title}}</h2>
-      <p class="section-lede">Grading is not our invention and it is not a negotiating tactic &mdash; it is how this material is priced everywhere. Knowing which grade you are holding is the difference between being paid for it and being paid for the cheapest thing in the container.</p>
+      <p class="section-lede">{{section_2_lead_html}}</p>
     </div>
     <div class="spec-wrap">
       <table class="spec">
@@ -100,7 +100,7 @@
     <div class="section-header">
       <div class="section-label">Where It Goes</div>
       <h2 class="section-title">{{section_4_title}}</h2>
-      <p class="section-lede">Copper runs on induction, where the chemistry can be held. It leaves as commodity ingot for mills and foundries, or as a blended alloy when someone has sent us a written specification.</p>
+      <p class="section-lede">{{section_4_lead_html}}</p>
     </div>
     <div class="features-grid">
       <div class="feature-card"><h3>Sell it outright</h3><p>One offer covering removal, freight and the metal. Because we own the furnace there is a floor under the number, and we can price it without finding a buyer first.</p></div>
@@ -115,7 +115,7 @@
     <div class="section-header">
       <div class="section-label">Other Streams</div>
       <h2 class="section-title">{{section_5_title}}</h2>
-      <p class="section-lede">Most jobs arrive as a mix. Separated metal prices as itself, so it is worth knowing what else is in the pile. <a href="/metals/">All metals we buy.</a></p>
+      <p class="section-lede">{{section_5_lead_html}}</p>
     </div>
     <ul class="pages-inline"><li><a href="/metals/brass-bronze/">Brass &amp; Bronze</a></li><li><a href="/metals/aluminum/">Aluminum</a></li><li><a href="/metals/lead/">Lead</a></li><li><a href="/metals/ferrous/">Ferrous</a></li><li><a href="/metals/titanium/">Titanium</a></li><li><a href="/metals/tungsten-carbide/">Carbide</a></li><li><a href="/metals/high-temperature-alloys/">High-Temp Alloys</a></li></ul>
   </div>
