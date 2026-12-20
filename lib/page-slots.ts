@@ -761,14 +761,12 @@ export const PAGE_SLOT_DEFAULTS: Record<string, SlotMap> =
     "section_7_lead_html": "Only your name and email are required. Rough quantity and calibers help us quote it."
   },
   "gar-hub.demil": {
-    "hero_headline": "DEMILITARIZATION SERVICES",
-    "hero_lead_html": "Controlled demilitarization and disposal of defense-related equipment and materials, using our documented process: rigorous chain of custody, complete documentation, and destruction verification.",
-    "section_1_title": "DEMILITARIZATION SERVICES",
-    "section_2_title": "COMPLIANCE & SECURITY",
-    "section_3_title": "EQUIPMENT TYPES",
-    "section_4_title": "RANGE BRASS, CLEANUP & BULLET POPPING",
-    "section_5_title": "DEMILITARIZATION REQUIREMENTS?",
-    "section_5_lead_html": "Contact us to discuss your DEMIL needs. All inquiries handled with appropriate confidentiality."
+    "hero_headline": "AMMUNITION DEMILITARIZATION & DESTRUCTION",
+    "hero_lead_html": "Defective, off-spec, surplus and recalled rounds destroyed for manufacturers, ranges, distributors and law enforcement. Every round runs through our furnace first and is rendered inert before anything is melted &mdash; with a certificate of destruction and weight ticket for every lot.",
+    "section_1_title": "COMMERCIAL AMMUNITION DEMIL",
+    "section_2_title": "DOCUMENTED, INERT, ACCOUNTED FOR",
+    "section_3_title": "WHAT WE TAKE",
+    "section_4_title": "RANGE BRASS, CLEANUP & BULLET POPPING"
   }
 }
 ;
