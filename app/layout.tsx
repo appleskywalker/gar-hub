@@ -66,6 +66,19 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <head>
         <style dangerouslySetInnerHTML={{ __html: globalStyles }} />
+        {/* Google Analytics 4 — single site-wide tag. Replaces the per-page
+            gtag snippets that only existed on the apex + a few pages, so EVERY
+            gar-usa.com + garittenhouse.com page (incl. the range/demil forms)
+            is now tracked. Also fires generate_lead on mailto: clicks (the
+            /contact page and demil CTAs are email links). */}
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-KMLFR3CJ0Q"></script>
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-KMLFR3CJ0Q');" +
+              "document.addEventListener('click',function(e){var t=e.target;var a=t&&t.closest?t.closest('a[href^=\"mailto:\"]'):null;if(a&&window.gtag){var to=(a.getAttribute('href')||'').replace('mailto:','').split('?')[0];gtag('event','generate_lead',{method:'email',to:to,page:location.pathname});}},true);",
+          }}
+        />
       </head>
       <body style={{ margin: 0 }}>{children}</body>
     </html>
