@@ -643,13 +643,11 @@ export const PAGE_SLOT_DEFAULTS: Record<string, SlotMap> =
     "section_3_lead_html": "Contact us to discuss your refinery, petrochemical, or energy facility needs."
   },
   "gar-hub.ammo": {
-    "hero_headline": "AMMUNITION DEMILITARIZATION",
-    "hero_lead_html": "Specialized asset recovery and facility services for ammunition manufacturers, storage facilities, and defense contractors. Safe handling protocols, regulatory compliance, and secure disposition of munitions-related equipment.",
-    "section_1_title": "SPECIALIZED SOLUTIONS",
-    "section_2_title": "OUR SERVICES",
-    "section_3_title": "RANGE BRASS, CLEANUP & BULLET POPPING",
-    "section_4_title": "AMMUNITION INDUSTRY NEEDS?",
-    "section_4_lead_html": "Contact us to discuss your facility requirements. All inquiries handled with appropriate confidentiality and security."
+    "hero_headline": "DEFECTIVE & SURPLUS AMMUNITION DESTRUCTION",
+    "hero_lead_html": "For ammunition manufacturers, loaders, importers, distributors and ranges. We destroy defective, off-spec, surplus and recalled rounds &mdash; every round runs through our furnace first and is rendered inert before anything is melted, with a certificate of destruction and weight ticket for every lot. Minimum 5,000 lbs.",
+    "section_1_title": "DEFECTIVE, SURPLUS & LIVE LOTS",
+    "section_2_title": "DECOMMISSIONING & ASSET RECOVERY",
+    "section_3_title": "RANGE BRASS, CLEANUP & BULLET POPPING"
   },
   "gar-hub.ar": {
     "hero_headline": "INDUSTRIAL ASSET RECOVERY",
